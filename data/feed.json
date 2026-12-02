@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T14:19:03+09:00",
-  "date": "2026-12-01",
+  "updated_at": "2026-12-02T21:46:50+09:00",
+  "date": "2026-12-02",
   "categories": {
     "home": {
       "label": "🛋 가구·홈스타일링",
@@ -14,7 +14,7 @@
             "channel_id": "UCLqX6D0cDWGqMWToI4MZGDQ",
             "thumbnail": "https://i.ytimg.com/vi/tzrLqJRjbno/maxresdefault.jpg",
             "published_at": "2024-08-22T10:05:17Z",
-            "view_count": 2859850,
+            "view_count": 2860057,
             "duration_sec": 60
           },
           {
@@ -25,19 +25,8 @@
             "channel_id": "UC0nlCnZUsKo5wgtyNLtEhTw",
             "thumbnail": "https://i.ytimg.com/vi/iRMMUTmJ4EU/maxresdefault.jpg",
             "published_at": "2024-07-28T12:35:00Z",
-            "view_count": 1960043,
+            "view_count": 1960379,
             "duration_sec": 18
-          },
-          {
-            "id": "M3u3hTQlo6M",
-            "url": "https://www.youtube.com/shorts/M3u3hTQlo6M",
-            "title": "혼자살면 이거 꼭 필요함!! #shorts  #쿠팡꿀템  #광고없음",
-            "channel": "리뷰하는 미미쨩",
-            "channel_id": "UChsVW8C9oiAmxAQPQ9AwX2g",
-            "thumbnail": "https://i.ytimg.com/vi/M3u3hTQlo6M/maxresdefault.jpg",
-            "published_at": "2024-07-18T11:00:31Z",
-            "view_count": 1923549,
-            "duration_sec": 58
           },
           {
             "id": "PmXU0SPTBUY",
@@ -47,8 +36,19 @@
             "channel_id": "UCLqX6D0cDWGqMWToI4MZGDQ",
             "thumbnail": "https://i.ytimg.com/vi/PmXU0SPTBUY/maxresdefault.jpg",
             "published_at": "2024-08-04T07:35:59Z",
-            "view_count": 1965301,
+            "view_count": 1966414,
             "duration_sec": 58
+          },
+          {
+            "id": "h2eiKbE5Moo",
+            "url": "https://www.youtube.com/shorts/h2eiKbE5Moo",
+            "title": "이렇게 꾸며보세요🌟좁은 방 이케아로 대변신",
+            "channel": "별주부",
+            "channel_id": "UCIm68umKEkiDhmRNF0CryOQ",
+            "thumbnail": "https://i.ytimg.com/vi/h2eiKbE5Moo/maxresdefault.jpg",
+            "published_at": "2025-05-10T12:12:31Z",
+            "view_count": 3134135,
+            "duration_sec": 31
           },
           {
             "id": "SHimUkJHpaw",
@@ -58,7 +58,7 @@
             "channel_id": "UCVVMkMh9ndNxg-nfL3E7IqA",
             "thumbnail": "https://i.ytimg.com/vi/SHimUkJHpaw/maxresdefault.jpg",
             "published_at": "2024-04-18T08:19:48Z",
-            "view_count": 1855355,
+            "view_count": 1856009,
             "duration_sec": 24
           },
           {
@@ -69,7 +69,7 @@
             "channel_id": "UCeJGO07aSJVhkWORRO3sccg",
             "thumbnail": "https://i.ytimg.com/vi/u6qwyLcktk8/maxresdefault.jpg",
             "published_at": "2025-03-14T10:44:09Z",
-            "view_count": 1770983,
+            "view_count": 1771184,
             "duration_sec": 36
           },
           {
@@ -80,33 +80,22 @@
             "channel_id": "UCwFNiYnTtrYuwO7YRWomatw",
             "thumbnail": "https://i.ytimg.com/vi/nTK9IXe_3Qo/maxresdefault.jpg",
             "published_at": "2025-02-15T11:41:01Z",
-            "view_count": 1713641,
+            "view_count": 1713899,
             "duration_sec": 59
           },
           {
-            "id": "J1PO5aVgp6M",
-            "url": "https://www.youtube.com/shorts/J1PO5aVgp6M",
-            "title": "무조건 설치하세요 #생활용품 #매트리스 #필수템",
-            "channel": "홈스토리",
-            "channel_id": "UCpANROseo-Ydh7zIhkKZedQ",
-            "thumbnail": "https://i.ytimg.com/vi/J1PO5aVgp6M/maxresdefault.jpg",
-            "published_at": "2025-01-11T23:00:15Z",
-            "view_count": 1394945,
-            "duration_sec": 15
+            "id": "fVb2i8Z1YPU",
+            "url": "https://www.youtube.com/shorts/fVb2i8Z1YPU",
+            "title": "쿠팡 무조건 사야할 3가지 #살림남",
+            "channel": "살림남 The Life",
+            "channel_id": "UCkEWsTetbUuGDg_O1S5UVBg",
+            "thumbnail": "https://i.ytimg.com/vi/fVb2i8Z1YPU/maxresdefault.jpg",
+            "published_at": "2024-06-26T02:02:00Z",
+            "view_count": 1469318,
+            "duration_sec": 23
           }
         ],
         "오늘의집 인기 인테리어 소품": [
-          {
-            "id": "XNJnRifzH88",
-            "url": "https://www.youtube.com/shorts/XNJnRifzH88",
-            "title": "#집꾸미기 #오늘의집추천템 #인테리어소품 #랜선집들이 #hometour",
-            "channel": "나띵 nadding",
-            "channel_id": "UCOKj6kLGSyI1XaOO00TaipA",
-            "thumbnail": "https://i.ytimg.com/vi/XNJnRifzH88/maxresdefault.jpg",
-            "published_at": "2024-07-14T08:41:36Z",
-            "view_count": 564932,
-            "duration_sec": 59
-          },
           {
             "id": "5_j0_7oqsbA",
             "url": "https://www.youtube.com/shorts/5_j0_7oqsbA",
@@ -115,7 +104,7 @@
             "channel_id": "UCL_LzhktKWf-ZK6g6jnmI2w",
             "thumbnail": "https://i.ytimg.com/vi/5_j0_7oqsbA/maxresdefault.jpg",
             "published_at": "2025-08-31T06:56:24Z",
-            "view_count": 781246,
+            "view_count": 782220,
             "duration_sec": 26
           },
           {
@@ -126,7 +115,7 @@
             "channel_id": "UCyqdxt-1WMH7IPhxMgVKJCQ",
             "thumbnail": "https://i.ytimg.com/vi/Weozb6Wfl5s/maxresdefault.jpg",
             "published_at": "2024-10-02T08:27:20Z",
-            "view_count": 489562,
+            "view_count": 489823,
             "duration_sec": 25
           },
           {
@@ -137,19 +126,8 @@
             "channel_id": "UCiIkbHb3fuS3raYybl775jA",
             "thumbnail": "https://i.ytimg.com/vi/yvNQ5A88Obo/maxresdefault.jpg",
             "published_at": "2025-04-04T06:02:04Z",
-            "view_count": 538595,
+            "view_count": 539496,
             "duration_sec": 13
-          },
-          {
-            "id": "NXhefwzhwkQ",
-            "url": "https://www.youtube.com/shorts/NXhefwzhwkQ",
-            "title": "인기투표 1위. 9만원대 빈백 질렀습니다",
-            "channel": "원룸만들기",
-            "channel_id": "UCLqX6D0cDWGqMWToI4MZGDQ",
-            "thumbnail": "https://i.ytimg.com/vi/NXhefwzhwkQ/maxresdefault.jpg",
-            "published_at": "2024-11-30T03:11:01Z",
-            "view_count": 248232,
-            "duration_sec": 56
           },
           {
             "id": "BP8NJ_JAheY",
@@ -159,7 +137,7 @@
             "channel_id": "UCiIkbHb3fuS3raYybl775jA",
             "thumbnail": "https://i.ytimg.com/vi/BP8NJ_JAheY/maxresdefault.jpg",
             "published_at": "2025-02-27T02:56:54Z",
-            "view_count": 242897,
+            "view_count": 242925,
             "duration_sec": 11
           },
           {
@@ -170,7 +148,7 @@
             "channel_id": "UCw9vB_Yjy6v5oUwduInxNtg",
             "thumbnail": "https://i.ytimg.com/vi/mktU9SH-fMY/maxresdefault.jpg",
             "published_at": "2026-04-22T09:37:26Z",
-            "view_count": 383188,
+            "view_count": 385912,
             "duration_sec": 46
           },
           {
@@ -181,8 +159,30 @@
             "channel_id": "UC4vN9NJCOg22QwfGmFc5X8g",
             "thumbnail": "https://i.ytimg.com/vi/8Rd-Dp-AI2k/maxresdefault.jpg",
             "published_at": "2025-06-26T15:08:41Z",
-            "view_count": 348251,
+            "view_count": 349076,
             "duration_sec": 17
+          },
+          {
+            "id": "AcPj2EHzXQA",
+            "url": "https://www.youtube.com/shorts/AcPj2EHzXQA",
+            "title": "저는 오늘의 집에 나오는 집들을 좋아합니다.#오늘의집#감성인테리어#구축아파트#살림초보",
+            "channel": "오늘도 묜묜 - 살림템 리뷰",
+            "channel_id": "UCtulzrpuF7tpcMfKXA30efQ",
+            "thumbnail": "https://i.ytimg.com/vi/AcPj2EHzXQA/maxresdefault.jpg",
+            "published_at": "2025-09-02T10:00:14Z",
+            "view_count": 260312,
+            "duration_sec": 50
+          },
+          {
+            "id": "YjWUVf2v5bE",
+            "url": "https://www.youtube.com/shorts/YjWUVf2v5bE",
+            "title": "방 그냥 이렇게만 꾸미세요 (오늘의집 디자이너 추천) #shorts #인테리어꿀팁",
+            "channel": "오늘의집",
+            "channel_id": "UCBKtitA1RwY7F32rCniV1dA",
+            "thumbnail": "https://i.ytimg.com/vi/YjWUVf2v5bE/maxresdefault.jpg",
+            "published_at": "2023-02-15T10:00:23Z",
+            "view_count": 59230,
+            "duration_sec": 47
           }
         ],
         "옷장 수납 정리 꿀템": [
@@ -194,7 +194,7 @@
             "channel_id": "UCXe0z0je45VmqE0JfanwNnw",
             "thumbnail": "https://i.ytimg.com/vi/8lt8oyCDZF0/maxresdefault.jpg",
             "published_at": "2024-01-30T04:36:32Z",
-            "view_count": 12167478,
+            "view_count": 12168880,
             "duration_sec": 59
           },
           {
@@ -205,7 +205,7 @@
             "channel_id": "UCu-lDxVxNLHN_w--hQDwyyg",
             "thumbnail": "https://i.ytimg.com/vi/kpTTIvJYifk/maxresdefault.jpg",
             "published_at": "2024-03-25T11:33:17Z",
-            "view_count": 6518084,
+            "view_count": 6520575,
             "duration_sec": 60
           },
           {
@@ -216,7 +216,7 @@
             "channel_id": "UCeJGO07aSJVhkWORRO3sccg",
             "thumbnail": "https://i.ytimg.com/vi/UU8CJwjd9Js/maxresdefault.jpg",
             "published_at": "2025-03-06T07:22:36Z",
-            "view_count": 6065411,
+            "view_count": 6068562,
             "duration_sec": 18
           },
           {
@@ -227,19 +227,8 @@
             "channel_id": "UCbLQHyl04s9xIPrfLn96iHQ",
             "thumbnail": "https://i.ytimg.com/vi/wHCHScoRl4k/maxresdefault.jpg",
             "published_at": "2025-09-16T03:42:14Z",
-            "view_count": 5765993,
+            "view_count": 5767631,
             "duration_sec": 29
-          },
-          {
-            "id": "RJy8graPoLg",
-            "url": "https://www.youtube.com/shorts/RJy8graPoLg",
-            "title": "이불정리할때 윗이불, 아래이불 쓰러뜨리고 넘어지고 정리가 어려울땐 다이소 추천템, 몰라서 못샀던 숨은 다이소 꿀템을 소개합니다! #살림노하우 #다이소 #꿀템추천 #살림",
-            "channel": "잼잼살림",
-            "channel_id": "UCE9eVadwJsv2y9rp5M1PqBQ",
-            "thumbnail": "https://i.ytimg.com/vi/RJy8graPoLg/maxresdefault.jpg",
-            "published_at": "2024-06-04T05:55:41Z",
-            "view_count": 2189514,
-            "duration_sec": 18
           },
           {
             "id": "bQAUujlPEr0",
@@ -249,7 +238,7 @@
             "channel_id": "UC0DO9iVMCdUOwRRnLcg94hw",
             "thumbnail": "https://i.ytimg.com/vi/bQAUujlPEr0/maxresdefault.jpg",
             "published_at": "2026-06-25T10:45:24Z",
-            "view_count": 3963001,
+            "view_count": 3968424,
             "duration_sec": 33
           },
           {
@@ -260,7 +249,7 @@
             "channel_id": "UC_KBVQUwgmE-RIA9Bb1UxqQ",
             "thumbnail": "https://i.ytimg.com/vi/GsyZegvBXrY/maxresdefault.jpg",
             "published_at": "2023-05-07T12:02:54Z",
-            "view_count": 1784107,
+            "view_count": 1784112,
             "duration_sec": 51
           },
           {
@@ -271,8 +260,19 @@
             "channel_id": "UC0DO9iVMCdUOwRRnLcg94hw",
             "thumbnail": "https://i.ytimg.com/vi/YV4zt09GEOI/maxresdefault.jpg",
             "published_at": "2026-06-29T10:30:08Z",
-            "view_count": 3858921,
+            "view_count": 3863816,
             "duration_sec": 27
+          },
+          {
+            "id": "h2eiKbE5Moo",
+            "url": "https://www.youtube.com/shorts/h2eiKbE5Moo",
+            "title": "이렇게 꾸며보세요🌟좁은 방 이케아로 대변신",
+            "channel": "별주부",
+            "channel_id": "UCIm68umKEkiDhmRNF0CryOQ",
+            "thumbnail": "https://i.ytimg.com/vi/h2eiKbE5Moo/maxresdefault.jpg",
+            "published_at": "2025-05-10T12:12:31Z",
+            "view_count": 3134135,
+            "duration_sec": 31
           }
         ],
         "가성비 원룸 가구 추천": [
@@ -284,7 +284,7 @@
             "channel_id": "UCqBzz0HqzH8xi-tBe68Dkew",
             "thumbnail": "https://i.ytimg.com/vi/DkRvqSugukA/maxresdefault.jpg",
             "published_at": "2025-03-05T08:47:31Z",
-            "view_count": 11120371,
+            "view_count": 11120893,
             "duration_sec": 19
           },
           {
@@ -295,7 +295,7 @@
             "channel_id": "UCu-lDxVxNLHN_w--hQDwyyg",
             "thumbnail": "https://i.ytimg.com/vi/cSXs7U3VAN0/maxresdefault.jpg",
             "published_at": "2024-10-22T03:08:31Z",
-            "view_count": 6234668,
+            "view_count": 6234836,
             "duration_sec": 53
           },
           {
@@ -306,7 +306,7 @@
             "channel_id": "UCBgSpQM6MYBFvrSEf7cC9Hg",
             "thumbnail": "https://i.ytimg.com/vi/x4uRhyMhZ7w/maxresdefault.jpg",
             "published_at": "2024-03-03T12:30:43Z",
-            "view_count": 6952108,
+            "view_count": 6954744,
             "duration_sec": 23
           },
           {
@@ -317,7 +317,7 @@
             "channel_id": "UCeJGO07aSJVhkWORRO3sccg",
             "thumbnail": "https://i.ytimg.com/vi/UU8CJwjd9Js/maxresdefault.jpg",
             "published_at": "2025-03-06T07:22:36Z",
-            "view_count": 6065411,
+            "view_count": 6068562,
             "duration_sec": 18
           },
           {
@@ -328,7 +328,7 @@
             "channel_id": "UCqBzz0HqzH8xi-tBe68Dkew",
             "thumbnail": "https://i.ytimg.com/vi/oXw_uC6wZTI/maxresdefault.jpg",
             "published_at": "2025-05-28T06:47:03Z",
-            "view_count": 7565108,
+            "view_count": 7566343,
             "duration_sec": 16
           },
           {
@@ -339,7 +339,7 @@
             "channel_id": "UCBKtitA1RwY7F32rCniV1dA",
             "thumbnail": "https://i.ytimg.com/vi/ah1Q8E38Ms8/maxresdefault.jpg",
             "published_at": "2023-04-05T10:00:02Z",
-            "view_count": 2846071,
+            "view_count": 2848414,
             "duration_sec": 39
           },
           {
@@ -350,7 +350,7 @@
             "channel_id": "UC7R8SwRngGEs0zt3Xl-Xpug",
             "thumbnail": "https://i.ytimg.com/vi/R4t5M2ES45k/maxresdefault.jpg",
             "published_at": "2023-02-28T15:31:56Z",
-            "view_count": 2548534,
+            "view_count": 2548647,
             "duration_sec": 31
           },
           {
@@ -361,7 +361,7 @@
             "channel_id": "UCXw58x86cQbgIn5fzBqnc2Q",
             "thumbnail": "https://i.ytimg.com/vi/BiE1hvdqfxQ/maxresdefault.jpg",
             "published_at": "2025-02-21T09:15:01Z",
-            "view_count": 4264665,
+            "view_count": 4267999,
             "duration_sec": 37
           }
         ],
@@ -374,7 +374,7 @@
             "channel_id": "UCXw58x86cQbgIn5fzBqnc2Q",
             "thumbnail": "https://i.ytimg.com/vi/iSeJN4OD7oA/maxresdefault.jpg",
             "published_at": "2024-03-15T09:15:01Z",
-            "view_count": 5309031,
+            "view_count": 5312487,
             "duration_sec": 32
           },
           {
@@ -385,7 +385,7 @@
             "channel_id": "UCo4m81FJ-dT8MqijBlhbN2A",
             "thumbnail": "https://i.ytimg.com/vi/0RQwoQb_NC8/maxresdefault.jpg",
             "published_at": "2025-04-25T04:37:43Z",
-            "view_count": 67279,
+            "view_count": 67306,
             "duration_sec": 47
           },
           {
@@ -407,7 +407,7 @@
             "channel_id": "UCyyk7IoDEQyYLBDLtmc2z_g",
             "thumbnail": "https://i.ytimg.com/vi/oNe3Gar0vGA/maxresdefault.jpg",
             "published_at": "2025-08-18T12:09:20Z",
-            "view_count": 23691,
+            "view_count": 23695,
             "duration_sec": 14
           },
           {
@@ -433,17 +433,6 @@
             "duration_sec": 15
           },
           {
-            "id": "nhBjwWF3aMQ",
-            "url": "https://www.youtube.com/shorts/nhBjwWF3aMQ",
-            "title": "🎓 삶의 질 높이는 효과적인 컴퓨터 책상 배치 방법 | 방꾸꿀팁EP.18",
-            "channel": "HOUSEKNOCK | 하우스노크",
-            "channel_id": "UC8L1DDRkfYIKrRl22_6-Fag",
-            "thumbnail": "https://i.ytimg.com/vi/nhBjwWF3aMQ/maxresdefault.jpg",
-            "published_at": "2025-07-03T09:15:06Z",
-            "view_count": 18008,
-            "duration_sec": 29
-          },
-          {
             "id": "tS7HfxMcscE",
             "url": "https://www.youtube.com/shorts/tS7HfxMcscE",
             "title": "벽을 밀었는데 방이 나오는 마법",
@@ -452,6 +441,17 @@
             "thumbnail": "https://i.ytimg.com/vi/tS7HfxMcscE/maxresdefault.jpg",
             "published_at": "2026-04-08T08:00:56Z",
             "view_count": 12309,
+            "duration_sec": 18
+          },
+          {
+            "id": "hV_3eH3RCaE",
+            "url": "https://www.youtube.com/shorts/hV_3eH3RCaE",
+            "title": "좁은 주방에 로망 실현? 와이프가 눈물 나게 좋아한 '이것'의 정체 💛",
+            "channel": "매일파파 ",
+            "channel_id": "UCP02tEu-ws9n7ydPM1pianw",
+            "thumbnail": "https://i.ytimg.com/vi/hV_3eH3RCaE/maxresdefault.jpg",
+            "published_at": "2026-02-14T19:39:26Z",
+            "view_count": 14461,
             "duration_sec": 18
           }
         ]
@@ -462,6 +462,17 @@
       "keywords": {
         "쿠팡 주방 꿀템 추천": [
           {
+            "id": "iX_Im1AQUhc",
+            "url": "https://www.youtube.com/shorts/iX_Im1AQUhc",
+            "title": "자취 10년차가 추천하는 효율템",
+            "channel": "소개팁 IntroTip",
+            "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
+            "thumbnail": "https://i.ytimg.com/vi/iX_Im1AQUhc/maxresdefault.jpg",
+            "published_at": "2025-06-26T10:35:16Z",
+            "view_count": 13355470,
+            "duration_sec": 33
+          },
+          {
             "id": "AnMWSTaar0E",
             "url": "https://www.youtube.com/shorts/AnMWSTaar0E",
             "title": "친구들이 궁금해 하는 주방템 4가지",
@@ -469,7 +480,7 @@
             "channel_id": "UC9lOjUorxPT9avPSQ8ORi5w",
             "thumbnail": "https://i.ytimg.com/vi/AnMWSTaar0E/maxresdefault.jpg",
             "published_at": "2025-10-17T10:27:42Z",
-            "view_count": 11426490,
+            "view_count": 11427364,
             "duration_sec": 60
           },
           {
@@ -480,7 +491,7 @@
             "channel_id": "UChdvf2uEGahgQvDyarQBeIA",
             "thumbnail": "https://i.ytimg.com/vi/3VXQp2vmN48/maxresdefault.jpg",
             "published_at": "2025-04-25T08:47:37Z",
-            "view_count": 7750283,
+            "view_count": 7750733,
             "duration_sec": 32
           },
           {
@@ -491,7 +502,7 @@
             "channel_id": "UC0h83_gWSs2o70laV94_xSQ",
             "thumbnail": "https://i.ytimg.com/vi/wLhTMoVDcr0/maxresdefault.jpg",
             "published_at": "2024-05-11T14:46:37Z",
-            "view_count": 3618335,
+            "view_count": 3619962,
             "duration_sec": 42
           },
           {
@@ -502,7 +513,7 @@
             "channel_id": "UCyWJ1DEvSLg6Xprj2ZzQEmQ",
             "thumbnail": "https://i.ytimg.com/vi/18TH6p4Rx8s/maxresdefault.jpg",
             "published_at": "2025-05-13T13:33:57Z",
-            "view_count": 6230792,
+            "view_count": 6230813,
             "duration_sec": 56
           },
           {
@@ -513,7 +524,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/e39tX549TRE/maxresdefault.jpg",
             "published_at": "2024-06-29T03:03:25Z",
-            "view_count": 2720145,
+            "view_count": 2720166,
             "duration_sec": 39
           },
           {
@@ -524,7 +535,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/FkBsC2iIpx4/maxresdefault.jpg",
             "published_at": "2025-07-29T09:58:05Z",
-            "view_count": 5432872,
+            "view_count": 5433608,
             "duration_sec": 29
           },
           {
@@ -535,19 +546,8 @@
             "channel_id": "UCylAPY4i5NpwkbfD4bBYeeA",
             "thumbnail": "https://i.ytimg.com/vi/4Ky0OwH0_Ag/maxresdefault.jpg",
             "published_at": "2025-02-04T01:09:02Z",
-            "view_count": 3073171,
+            "view_count": 3073196,
             "duration_sec": 51
-          },
-          {
-            "id": "zuFr5Dudyhg",
-            "url": "https://www.youtube.com/shorts/zuFr5Dudyhg",
-            "title": "해외직구여도 꼭 사고 싶은 쿠팡 꿀템 세 가지",
-            "channel": "쇼핑맘",
-            "channel_id": "UC9lOjUorxPT9avPSQ8ORi5w",
-            "thumbnail": "https://i.ytimg.com/vi/zuFr5Dudyhg/maxresdefault.jpg",
-            "published_at": "2025-03-26T10:21:26Z",
-            "view_count": 4196683,
-            "duration_sec": 60
           }
         ],
         "다이소 자취 가전 리뷰": [
@@ -559,7 +559,7 @@
             "channel_id": "UCTR8olTLg8LBfTgVwt-6icQ",
             "thumbnail": "https://i.ytimg.com/vi/3W0odU4bufY/maxresdefault.jpg",
             "published_at": "2025-07-23T12:02:23Z",
-            "view_count": 9580519,
+            "view_count": 9580786,
             "duration_sec": 51
           },
           {
@@ -570,19 +570,8 @@
             "channel_id": "UCGSXeLAGMfhKQ62t8JyLokg",
             "thumbnail": "https://i.ytimg.com/vi/8NbMAmlaXk4/maxresdefault.jpg",
             "published_at": "2025-06-23T11:47:07Z",
-            "view_count": 5539277,
+            "view_count": 5539326,
             "duration_sec": 48
-          },
-          {
-            "id": "mMSS66aN3aI",
-            "url": "https://www.youtube.com/shorts/mMSS66aN3aI",
-            "title": "🚨 다이소 가면 무조건 사세요! 자석 행거 하나로 수납 끝(0282번)",
-            "channel": "꿀템줍줍",
-            "channel_id": "UC0DO9iVMCdUOwRRnLcg94hw",
-            "thumbnail": "https://i.ytimg.com/vi/mMSS66aN3aI/maxresdefault.jpg",
-            "published_at": "2026-07-25T09:15:06Z",
-            "view_count": 3173985,
-            "duration_sec": 24
           },
           {
             "id": "YlSJIzGxqPo",
@@ -592,7 +581,7 @@
             "channel_id": "UCLz0eupE7mCYgoRwcXkMhYA",
             "thumbnail": "https://i.ytimg.com/vi/YlSJIzGxqPo/maxresdefault.jpg",
             "published_at": "2023-02-10T02:22:46Z",
-            "view_count": 1211129,
+            "view_count": 1211516,
             "duration_sec": 29
           },
           {
@@ -603,7 +592,7 @@
             "channel_id": "UChdvf2uEGahgQvDyarQBeIA",
             "thumbnail": "https://i.ytimg.com/vi/DaeSdew8GII/maxresdefault.jpg",
             "published_at": "2025-06-23T09:28:56Z",
-            "view_count": 2117912,
+            "view_count": 2117995,
             "duration_sec": 36
           },
           {
@@ -614,7 +603,7 @@
             "channel_id": "UCPo7St861anFa5bTtLSs3vg",
             "thumbnail": "https://i.ytimg.com/vi/o7aeg3Or4YI/maxresdefault.jpg",
             "published_at": "2024-10-10T09:35:00Z",
-            "view_count": 982871,
+            "view_count": 983004,
             "duration_sec": 59
           },
           {
@@ -625,7 +614,7 @@
             "channel_id": "UC1RaCBO4zHvO8QQbfxeTb6g",
             "thumbnail": "https://i.ytimg.com/vi/xevmqeQNM3A/maxresdefault.jpg",
             "published_at": "2024-02-23T03:38:01Z",
-            "view_count": 536001,
+            "view_count": 536095,
             "duration_sec": 38
           },
           {
@@ -636,8 +625,19 @@
             "channel_id": "UCGSXeLAGMfhKQ62t8JyLokg",
             "thumbnail": "https://i.ytimg.com/vi/dcRcSLSrESI/maxresdefault.jpg",
             "published_at": "2026-10-06T11:48:26Z",
-            "view_count": 802504,
+            "view_count": 803766,
             "duration_sec": 29
+          },
+          {
+            "id": "cvj1NdmBSHY",
+            "url": "https://www.youtube.com/shorts/cvj1NdmBSHY",
+            "title": "사면 또 사고싶어서 큰일인 다이소 세탁조 클리너 추천!",
+            "channel": "라이프 트라이",
+            "channel_id": "UCi3Yh83PgwVnjmf66wOKB5w",
+            "thumbnail": "https://i.ytimg.com/vi/cvj1NdmBSHY/maxresdefault.jpg",
+            "published_at": "2025-03-10T11:00:52Z",
+            "view_count": 335392,
+            "duration_sec": 15
           }
         ],
         "삶의 질 수직상승 가전": [
@@ -649,7 +649,7 @@
             "channel_id": "UC8oHXxzrewDNtAZfV57UaSw",
             "thumbnail": "https://i.ytimg.com/vi/NShn4tzy1Ss/maxresdefault.jpg",
             "published_at": "2026-08-23T23:28:42Z",
-            "view_count": 2122607,
+            "view_count": 2122692,
             "duration_sec": 23
           },
           {
@@ -660,7 +660,7 @@
             "channel_id": "UC2bN1vE7esxNXhBSYIHzQwg",
             "thumbnail": "https://i.ytimg.com/vi/uEOLbAY_DWY/maxresdefault.jpg",
             "published_at": "2024-05-27T10:30:18Z",
-            "view_count": 819582,
+            "view_count": 819593,
             "duration_sec": 49
           },
           {
@@ -671,7 +671,7 @@
             "channel_id": "UCXQRYw25xKBXGaMfb4FnnZQ",
             "thumbnail": "https://i.ytimg.com/vi/3gGnJhgA4XA/maxresdefault.jpg",
             "published_at": "2026-03-04T01:26:07Z",
-            "view_count": 1551657,
+            "view_count": 1551662,
             "duration_sec": 32
           },
           {
@@ -682,7 +682,7 @@
             "channel_id": "UC1lpMB1gE4xNq785VyHwbQA",
             "thumbnail": "https://i.ytimg.com/vi/p6teRgnO5sE/maxresdefault.jpg",
             "published_at": "2026-06-21T01:00:36Z",
-            "view_count": 1610295,
+            "view_count": 1618336,
             "duration_sec": 29
           },
           {
@@ -693,7 +693,7 @@
             "channel_id": "UCXQRYw25xKBXGaMfb4FnnZQ",
             "thumbnail": "https://i.ytimg.com/vi/POZ4Mgv-4E4/maxresdefault.jpg",
             "published_at": "2026-02-13T01:10:55Z",
-            "view_count": 1302390,
+            "view_count": 1303181,
             "duration_sec": 30
           },
           {
@@ -704,19 +704,8 @@
             "channel_id": "UCkcn-b6LOjwAaWVB9apBTOQ",
             "thumbnail": "https://i.ytimg.com/vi/45YUz77Ru0U/maxresdefault.jpg",
             "published_at": "2026-10-15T12:00:03Z",
-            "view_count": 1186608,
+            "view_count": 1216791,
             "duration_sec": 24
-          },
-          {
-            "id": "zoMRB1OFUvY",
-            "url": "https://www.youtube.com/shorts/zoMRB1OFUvY",
-            "title": "혼삶의 질 수직 상승하는 1인가구 미친 다이소템 네가지",
-            "channel": "살림살림",
-            "channel_id": "UCHDoSsAuTymqINcnxpqXc5w",
-            "thumbnail": "https://i.ytimg.com/vi/zoMRB1OFUvY/maxresdefault.jpg",
-            "published_at": "2026-03-26T09:30:36Z",
-            "view_count": 662883,
-            "duration_sec": 59
           },
           {
             "id": "E6xBSj78akk",
@@ -726,8 +715,19 @@
             "channel_id": "UCzdHgBttzAIOKW0_CAiaMUQ",
             "thumbnail": "https://i.ytimg.com/vi/E6xBSj78akk/maxresdefault.jpg",
             "published_at": "2026-04-15T08:30:08Z",
-            "view_count": 615191,
+            "view_count": 615192,
             "duration_sec": 47
+          },
+          {
+            "id": "2FRd323bcpI",
+            "url": "https://www.youtube.com/shorts/2FRd323bcpI",
+            "title": "삶의 질 수직 상승 꿀템 2가지 #봄집사",
+            "channel": "봄집사",
+            "channel_id": "UCARh5WQzpBbU-r3HcJRXniA",
+            "thumbnail": "https://i.ytimg.com/vi/2FRd323bcpI/maxresdefault.jpg",
+            "published_at": "2023-11-29T12:45:00Z",
+            "view_count": 270523,
+            "duration_sec": 55
           }
         ],
         "가성비 미니 가전제품": [
@@ -739,7 +739,7 @@
             "channel_id": "UCJKZoVf3RIMfFffjdseqdEg",
             "thumbnail": "https://i.ytimg.com/vi/-ZTc3mqcnYk/maxresdefault.jpg",
             "published_at": "2024-03-25T10:36:00Z",
-            "view_count": 2944630,
+            "view_count": 2944996,
             "duration_sec": 49
           },
           {
@@ -761,19 +761,8 @@
             "channel_id": "UCeJGO07aSJVhkWORRO3sccg",
             "thumbnail": "https://i.ytimg.com/vi/u6qwyLcktk8/maxresdefault.jpg",
             "published_at": "2025-03-14T10:44:09Z",
-            "view_count": 1770983,
+            "view_count": 1771184,
             "duration_sec": 36
-          },
-          {
-            "id": "Ep0puhtpCks",
-            "url": "https://www.youtube.com/shorts/Ep0puhtpCks",
-            "title": "한 번 사면 평생 뽕 뽑는 소형가전 best2 #살림 #살림브이로그",
-            "channel": "쓸모집_쓸모 있는 살림 모음Zip",
-            "channel_id": "UCGw1DUgI4zrjujJPh5zt-Tw",
-            "thumbnail": "https://i.ytimg.com/vi/Ep0puhtpCks/maxresdefault.jpg",
-            "published_at": "2025-05-09T11:00:23Z",
-            "view_count": 837919,
-            "duration_sec": 49
           },
           {
             "id": "OL4s3yLk9sg",
@@ -783,8 +772,19 @@
             "channel_id": "UC999VUMvFZAe_Yt2WoUxJZA",
             "thumbnail": "https://i.ytimg.com/vi/OL4s3yLk9sg/maxresdefault.jpg",
             "published_at": "2024-09-07T11:32:06Z",
-            "view_count": 383521,
+            "view_count": 383534,
             "duration_sec": 50
+          },
+          {
+            "id": "LB34PdsjJIk",
+            "url": "https://www.youtube.com/shorts/LB34PdsjJIk",
+            "title": "혹시 미니 건조기 필요하신분? #미디어 #건조기 #미니건조기",
+            "channel": "리뷰하는 회사원",
+            "channel_id": "UCGtY9qyrQqqPlkNqAwccjNQ",
+            "thumbnail": "https://i.ytimg.com/vi/LB34PdsjJIk/maxresdefault.jpg",
+            "published_at": "2024-05-24T09:30:05Z",
+            "view_count": 451351,
+            "duration_sec": 36
           },
           {
             "id": "COUcOvr26Pw",
@@ -794,7 +794,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/COUcOvr26Pw/maxresdefault.jpg",
             "published_at": "2025-04-02T10:37:09Z",
-            "view_count": 765790,
+            "view_count": 765917,
             "duration_sec": 42
           },
           {
@@ -805,7 +805,7 @@
             "channel_id": "UCHZBUWaqKgzea6XMb1mYDvQ",
             "thumbnail": "https://i.ytimg.com/vi/GshAi3W50PA/maxresdefault.jpg",
             "published_at": "2025-06-28T03:19:24Z",
-            "view_count": 550394,
+            "view_count": 550572,
             "duration_sec": 32
           },
           {
@@ -816,7 +816,7 @@
             "channel_id": "UCwFNiYnTtrYuwO7YRWomatw",
             "thumbnail": "https://i.ytimg.com/vi/V1A2qHBlgp8/maxresdefault.jpg",
             "published_at": "2025-02-01T12:39:00Z",
-            "view_count": 308758,
+            "view_count": 308823,
             "duration_sec": 56
           }
         ],
@@ -829,7 +829,7 @@
             "channel_id": "UCHZBUWaqKgzea6XMb1mYDvQ",
             "thumbnail": "https://i.ytimg.com/vi/GshAi3W50PA/maxresdefault.jpg",
             "published_at": "2025-06-28T03:19:24Z",
-            "view_count": 550409,
+            "view_count": 550572,
             "duration_sec": 32
           },
           {
@@ -840,7 +840,7 @@
             "channel_id": "UCnYNEkkzLPztNPUzGE6UAHQ",
             "thumbnail": "https://i.ytimg.com/vi/zV1pfdvWkRk/maxresdefault.jpg",
             "published_at": "2025-05-24T10:00:48Z",
-            "view_count": 263819,
+            "view_count": 263850,
             "duration_sec": 12
           },
           {
@@ -851,7 +851,7 @@
             "channel_id": "UCCe4X0P3sQKM0IOlggCsmAA",
             "thumbnail": "https://i.ytimg.com/vi/EJbWbhf-6ok/maxresdefault.jpg",
             "published_at": "2024-10-02T10:30:06Z",
-            "view_count": 27540,
+            "view_count": 27554,
             "duration_sec": 21
           },
           {
@@ -873,19 +873,8 @@
             "channel_id": "UC1k58VwDHMGrJsBU5A2H-Yg",
             "thumbnail": "https://i.ytimg.com/vi/0--275U7i9g/maxresdefault.jpg",
             "published_at": "2025-09-05T09:00:01Z",
-            "view_count": 10844,
+            "view_count": 10866,
             "duration_sec": 23
-          },
-          {
-            "id": "hvd0BRCF_Yw",
-            "url": "https://www.youtube.com/shorts/hvd0BRCF_Yw",
-            "title": "[제품 리뷰] 노마드 무선 헤어드라이기!!",
-            "channel": "시계 커스텀은 내가 최고~!",
-            "channel_id": "UCLF5C2SFAqLVkoHEIaUiRJg",
-            "thumbnail": "https://i.ytimg.com/vi/hvd0BRCF_Yw/maxresdefault.jpg",
-            "published_at": "2024-07-09T12:30:37Z",
-            "view_count": 6770,
-            "duration_sec": 41
           },
           {
             "id": "tsC5iKg8hss",
@@ -895,7 +884,7 @@
             "channel_id": "UCLiXpjsmqF06auXtF5n20fQ",
             "thumbnail": "https://i.ytimg.com/vi/tsC5iKg8hss/maxresdefault.jpg",
             "published_at": "2025-04-13T10:22:30Z",
-            "view_count": 8859,
+            "view_count": 8867,
             "duration_sec": 28
           },
           {
@@ -906,8 +895,19 @@
             "channel_id": "UCCa0G54IrNESTxTISUdpHMg",
             "thumbnail": "https://i.ytimg.com/vi/DsFzCk5_vX0/maxresdefault.jpg",
             "published_at": "2025-07-24T21:00:22Z",
-            "view_count": 5369,
+            "view_count": 5370,
             "duration_sec": 35
+          },
+          {
+            "id": "4JIqISe0cFc",
+            "url": "https://www.youtube.com/shorts/4JIqISe0cFc",
+            "title": "신일 큐브 S10 서큘레이터 리뷰｜BLDC 저소음+무선+공기순환 여름가전 추천",
+            "channel": "하소비TV",
+            "channel_id": "UCmQSiBqv_E7Vlhg3z4s2_hQ",
+            "thumbnail": "https://i.ytimg.com/vi/4JIqISe0cFc/maxresdefault.jpg",
+            "published_at": "2025-07-16T05:00:04Z",
+            "view_count": 2570,
+            "duration_sec": 46
           }
         ]
       }
@@ -917,17 +917,6 @@
       "keywords": {
         "다이소 청소 꿀템 추천": [
           {
-            "id": "ba5ENyqTMls",
-            "url": "https://www.youtube.com/shorts/ba5ENyqTMls",
-            "title": "다이소 VIP 여자친구가 알려준 숨겨진 꿀템 모음ㅋ",
-            "channel": "티벳동생",
-            "channel_id": "UCHjEdCXNYyvgWWcCZVTxWHA",
-            "thumbnail": "https://i.ytimg.com/vi/ba5ENyqTMls/maxresdefault.jpg",
-            "published_at": "2023-06-19T10:20:28Z",
-            "view_count": 11969818,
-            "duration_sec": 41
-          },
-          {
             "id": "t_iQm3IU9qE",
             "url": "https://www.youtube.com/shorts/t_iQm3IU9qE",
             "title": "♥️다이소♥️ 숨은 꿀템은? 쇼핑전 필수! BEST5",
@@ -935,7 +924,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/t_iQm3IU9qE/maxresdefault.jpg",
             "published_at": "2023-06-19T10:54:39Z",
-            "view_count": 7039204,
+            "view_count": 7039753,
             "duration_sec": 55
           },
           {
@@ -946,7 +935,7 @@
             "channel_id": "UCmBeuONh4NLs9QRyEEUE_gg",
             "thumbnail": "https://i.ytimg.com/vi/R1Ob3PHrPnk/maxresdefault.jpg",
             "published_at": "2026-09-17T10:00:36Z",
-            "view_count": 11112069,
+            "view_count": 11160626,
             "duration_sec": 25
           },
           {
@@ -957,7 +946,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/bA3L5uDWR00/maxresdefault.jpg",
             "published_at": "2024-08-08T11:10:55Z",
-            "view_count": 5419578,
+            "view_count": 5419749,
             "duration_sec": 49
           },
           {
@@ -968,7 +957,7 @@
             "channel_id": "UCARh5WQzpBbU-r3HcJRXniA",
             "thumbnail": "https://i.ytimg.com/vi/5eizlm-h5Aw/maxresdefault.jpg",
             "published_at": "2023-07-09T01:15:01Z",
-            "view_count": 4985223,
+            "view_count": 4985267,
             "duration_sec": 47
           },
           {
@@ -979,7 +968,7 @@
             "channel_id": "UCFmWS6ExbVnYPYA05JX_LnQ",
             "thumbnail": "https://i.ytimg.com/vi/-MKcbVZES1Q/maxresdefault.jpg",
             "published_at": "2024-12-21T05:13:24Z",
-            "view_count": 6800753,
+            "view_count": 6802260,
             "duration_sec": 57
           },
           {
@@ -990,7 +979,7 @@
             "channel_id": "UCyWJ1DEvSLg6Xprj2ZzQEmQ",
             "thumbnail": "https://i.ytimg.com/vi/5D167sa6uVQ/maxresdefault.jpg",
             "published_at": "2024-07-29T10:46:52Z",
-            "view_count": 5402589,
+            "view_count": 5402604,
             "duration_sec": 55
           },
           {
@@ -1001,8 +990,19 @@
             "channel_id": "UCTR8olTLg8LBfTgVwt-6icQ",
             "thumbnail": "https://i.ytimg.com/vi/iwirj5IoXrY/maxresdefault.jpg",
             "published_at": "2025-06-16T10:47:45Z",
-            "view_count": 8827507,
+            "view_count": 8828748,
             "duration_sec": 44
+          },
+          {
+            "id": "uoWvLVpfhEg",
+            "url": "https://www.youtube.com/shorts/uoWvLVpfhEg",
+            "title": "'이 장갑' 하나면 끝! 물 안 튀고 깨끗해지는 역대급 방충망 청소법",
+            "channel": "봄집사",
+            "channel_id": "UCARh5WQzpBbU-r3HcJRXniA",
+            "thumbnail": "https://i.ytimg.com/vi/uoWvLVpfhEg/maxresdefault.jpg",
+            "published_at": "2026-05-07T10:45:00Z",
+            "view_count": 8065047,
+            "duration_sec": 39
           }
         ],
         "쿠팡 욕실 필수템 리뷰": [
@@ -1014,7 +1014,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/bA3L5uDWR00/maxresdefault.jpg",
             "published_at": "2024-08-08T11:10:55Z",
-            "view_count": 5419578,
+            "view_count": 5419766,
             "duration_sec": 49
           },
           {
@@ -1025,7 +1025,7 @@
             "channel_id": "UCZKQoq28tsNzTyTr5n8_y6g",
             "thumbnail": "https://i.ytimg.com/vi/qei-VC3fMvg/maxresdefault.jpg",
             "published_at": "2025-05-26T12:01:34Z",
-            "view_count": 3403617,
+            "view_count": 3403845,
             "duration_sec": 42
           },
           {
@@ -1047,7 +1047,7 @@
             "channel_id": "UCRbEiUpp2qOGjYW2KpDnsDw",
             "thumbnail": "https://i.ytimg.com/vi/UMvE6scg98E/maxresdefault.jpg",
             "published_at": "2024-09-10T02:52:57Z",
-            "view_count": 1730296,
+            "view_count": 1730660,
             "duration_sec": 23
           },
           {
@@ -1058,7 +1058,7 @@
             "channel_id": "UCR-rSr__YloP08_byJvVd9w",
             "thumbnail": "https://i.ytimg.com/vi/q3bJsHKb5HA/maxresdefault.jpg",
             "published_at": "2025-07-21T23:00:52Z",
-            "view_count": 3218606,
+            "view_count": 3218769,
             "duration_sec": 32
           },
           {
@@ -1069,7 +1069,7 @@
             "channel_id": "UCQmJKDw_HHVDXwWcgZovvAw",
             "thumbnail": "https://i.ytimg.com/vi/lcezt3_ume4/maxresdefault.jpg",
             "published_at": "2025-03-20T09:30:17Z",
-            "view_count": 1799433,
+            "view_count": 1799478,
             "duration_sec": 33
           },
           {
@@ -1080,7 +1080,7 @@
             "channel_id": "UCk-Y9lv2UGfTfkfNw0j3WPQ",
             "thumbnail": "https://i.ytimg.com/vi/43PHrBkK1vQ/maxresdefault.jpg",
             "published_at": "2024-11-21T09:30:03Z",
-            "view_count": 903212,
+            "view_count": 903343,
             "duration_sec": 51
           },
           {
@@ -1091,7 +1091,7 @@
             "channel_id": "UCk-Y9lv2UGfTfkfNw0j3WPQ",
             "thumbnail": "https://i.ytimg.com/vi/bVgn3hJvTWk/maxresdefault.jpg",
             "published_at": "2024-09-28T06:30:16Z",
-            "view_count": 422540,
+            "view_count": 422618,
             "duration_sec": 56
           }
         ],
@@ -1104,8 +1104,19 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/iX_Im1AQUhc/maxresdefault.jpg",
             "published_at": "2025-06-26T10:35:16Z",
-            "view_count": 13352828,
+            "view_count": 13355470,
             "duration_sec": 33
+          },
+          {
+            "id": "-MKcbVZES1Q",
+            "url": "https://www.youtube.com/shorts/-MKcbVZES1Q",
+            "title": "요즘 난리난 다이소 추천 꿀템 Best.10❗️ #다이소추천템 #다이소꿀템 #다이소살림템 #다이소템 #다이소추천",
+            "channel": "살림해커",
+            "channel_id": "UCFmWS6ExbVnYPYA05JX_LnQ",
+            "thumbnail": "https://i.ytimg.com/vi/-MKcbVZES1Q/maxresdefault.jpg",
+            "published_at": "2024-12-21T05:13:24Z",
+            "view_count": 6802260,
+            "duration_sec": 57
           },
           {
             "id": "PIrb9FhsRAQ",
@@ -1115,7 +1126,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/PIrb9FhsRAQ/maxresdefault.jpg",
             "published_at": "2025-05-04T09:59:27Z",
-            "view_count": 7422706,
+            "view_count": 7423140,
             "duration_sec": 37
           },
           {
@@ -1126,7 +1137,7 @@
             "channel_id": "UChdvf2uEGahgQvDyarQBeIA",
             "thumbnail": "https://i.ytimg.com/vi/3VXQp2vmN48/maxresdefault.jpg",
             "published_at": "2025-04-25T08:47:37Z",
-            "view_count": 7750283,
+            "view_count": 7750748,
             "duration_sec": 32
           },
           {
@@ -1137,7 +1148,7 @@
             "channel_id": "UChdvf2uEGahgQvDyarQBeIA",
             "thumbnail": "https://i.ytimg.com/vi/OmfuwDMkOZU/maxresdefault.jpg",
             "published_at": "2025-04-17T09:30:15Z",
-            "view_count": 5199293,
+            "view_count": 5199412,
             "duration_sec": 35
           },
           {
@@ -1148,7 +1159,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/goIvnQOuibE/maxresdefault.jpg",
             "published_at": "2025-06-16T10:08:06Z",
-            "view_count": 3702688,
+            "view_count": 3702759,
             "duration_sec": 37
           },
           {
@@ -1159,19 +1170,8 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/w7Lxaqmyi_w/maxresdefault.jpg",
             "published_at": "2025-06-10T10:10:23Z",
-            "view_count": 2974300,
+            "view_count": 2975588,
             "duration_sec": 36
-          },
-          {
-            "id": "MfjnCiRxIu0",
-            "url": "https://www.youtube.com/shorts/MfjnCiRxIu0",
-            "title": "다이소 무조건 사야하는 3가지 #다이소추천템",
-            "channel": "리뷰몽키",
-            "channel_id": "UC73KXJmNs-Ebbi7meGeDLMg",
-            "thumbnail": "https://i.ytimg.com/vi/MfjnCiRxIu0/maxresdefault.jpg",
-            "published_at": "2024-05-15T11:32:00Z",
-            "view_count": 1884898,
-            "duration_sec": 25
           },
           {
             "id": "_Nvc2xRrd1o",
@@ -1181,7 +1181,7 @@
             "channel_id": "UCHDoSsAuTymqINcnxpqXc5w",
             "thumbnail": "https://i.ytimg.com/vi/_Nvc2xRrd1o/maxresdefault.jpg",
             "published_at": "2025-06-29T09:01:01Z",
-            "view_count": 1795261,
+            "view_count": 1795320,
             "duration_sec": 60
           }
         ],
@@ -1194,7 +1194,7 @@
             "channel_id": "UC9k1vn9ErCoe7JngU6SubVw",
             "thumbnail": "https://i.ytimg.com/vi/MZsV5DLXmss/maxresdefault.jpg",
             "published_at": "2024-03-28T12:00:19Z",
-            "view_count": 3511610,
+            "view_count": 3511662,
             "duration_sec": 39
           },
           {
@@ -1205,7 +1205,7 @@
             "channel_id": "UCBKtitA1RwY7F32rCniV1dA",
             "thumbnail": "https://i.ytimg.com/vi/30OgEeqqeRU/maxresdefault.jpg",
             "published_at": "2024-06-14T10:00:03Z",
-            "view_count": 3073559,
+            "view_count": 3073863,
             "duration_sec": 41
           },
           {
@@ -1216,7 +1216,7 @@
             "channel_id": "UCxUehMOQma_eJzvWK7-OvFQ",
             "thumbnail": "https://i.ytimg.com/vi/hq15TYQUrZA/maxresdefault.jpg",
             "published_at": "2024-04-23T07:45:47Z",
-            "view_count": 1913249,
+            "view_count": 1913255,
             "duration_sec": 33
           },
           {
@@ -1227,8 +1227,19 @@
             "channel_id": "UCQQIP6ObL4Yjc-k1sJXXOZQ",
             "thumbnail": "https://i.ytimg.com/vi/w0rNwdBHgjU/maxresdefault.jpg",
             "published_at": "2025-09-21T12:32:02Z",
-            "view_count": 3693211,
+            "view_count": 3693603,
             "duration_sec": 26
+          },
+          {
+            "id": "JI8w6m6M16s",
+            "url": "https://www.youtube.com/shorts/JI8w6m6M16s",
+            "title": "칼각 정리의 신 빽가가 직접 추천하는 이케아 삶의 질 상승템 TOP 3",
+            "channel": "초몰입",
+            "channel_id": "UCbVrPeYDWhvlyHRYvFFonhw",
+            "thumbnail": "https://i.ytimg.com/vi/JI8w6m6M16s/maxresdefault.jpg",
+            "published_at": "2026-07-21T10:23:05Z",
+            "view_count": 771895,
+            "duration_sec": 34
           },
           {
             "id": "mMkOqXqhwMI",
@@ -1238,7 +1249,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/mMkOqXqhwMI/maxresdefault.jpg",
             "published_at": "2025-07-28T10:24:51Z",
-            "view_count": 2626465,
+            "view_count": 2627158,
             "duration_sec": 25
           },
           {
@@ -1249,7 +1260,7 @@
             "channel_id": "UCXQRYw25xKBXGaMfb4FnnZQ",
             "thumbnail": "https://i.ytimg.com/vi/xF4vQHRsh-U/maxresdefault.jpg",
             "published_at": "2026-02-20T01:07:15Z",
-            "view_count": 2972185,
+            "view_count": 2978614,
             "duration_sec": 33
           },
           {
@@ -1260,19 +1271,8 @@
             "channel_id": "UChdvf2uEGahgQvDyarQBeIA",
             "thumbnail": "https://i.ytimg.com/vi/7yd_aCVfRQ0/maxresdefault.jpg",
             "published_at": "2025-07-27T07:15:00Z",
-            "view_count": 1579838,
+            "view_count": 1580749,
             "duration_sec": 34
-          },
-          {
-            "id": "xWPJelo8MdE",
-            "url": "https://www.youtube.com/shorts/xWPJelo8MdE",
-            "title": "삶의질 수직상승 욕실템..🩵",
-            "channel": "미니로운생활",
-            "channel_id": "UCy84pu9zehcKYZ40jU595aA",
-            "thumbnail": "https://i.ytimg.com/vi/xWPJelo8MdE/maxresdefault.jpg",
-            "published_at": "2023-11-30T09:01:39Z",
-            "view_count": 381470,
-            "duration_sec": 60
           }
         ],
         "안 쓰면 손해인 살림템": [
@@ -1284,7 +1284,7 @@
             "channel_id": "UCNr2GowYSvHJiogpFnzO01Q",
             "thumbnail": "https://i.ytimg.com/vi/jw3q06ZoVvk/maxresdefault.jpg",
             "published_at": "2025-07-06T10:55:02Z",
-            "view_count": 242481,
+            "view_count": 242555,
             "duration_sec": 13
           },
           {
@@ -1295,7 +1295,7 @@
             "channel_id": "UCiQXsgXn1U-UECRpS-A0f2w",
             "thumbnail": "https://i.ytimg.com/vi/NAYq2WC-dCo/maxresdefault.jpg",
             "published_at": "2026-11-15T02:13:04Z",
-            "view_count": 141751,
+            "view_count": 150882,
             "duration_sec": 48
           },
           {
@@ -1308,17 +1308,6 @@
             "published_at": "2025-07-04T13:00:55Z",
             "view_count": 65025,
             "duration_sec": 42
-          },
-          {
-            "id": "Ukqcn_z0e3g",
-            "url": "https://www.youtube.com/shorts/Ukqcn_z0e3g",
-            "title": "다이소도 감탄한 미친 활용법 #생활용품",
-            "channel": "홈스토리",
-            "channel_id": "UCpANROseo-Ydh7zIhkKZedQ",
-            "thumbnail": "https://i.ytimg.com/vi/Ukqcn_z0e3g/maxresdefault.jpg",
-            "published_at": "2026-09-20T22:14:11Z",
-            "view_count": 29632,
-            "duration_sec": 23
           },
           {
             "id": "IVDupzh54KU",
@@ -1363,6 +1352,17 @@
             "published_at": "2025-05-02T13:00:47Z",
             "view_count": 9037,
             "duration_sec": 28
+          },
+          {
+            "id": "MXrS5dY3wB0",
+            "url": "https://www.youtube.com/shorts/MXrS5dY3wB0",
+            "title": "이거 안 쓰면 손해? 난방비 아껴주는 만능 방풍커튼 #살림템 #꿀팁 #겨울철",
+            "channel": "갓잇꿀템",
+            "channel_id": "UChHJm338qzw1AWvNjVS9YSw",
+            "thumbnail": "https://i.ytimg.com/vi/MXrS5dY3wB0/maxresdefault.jpg",
+            "published_at": "2026-10-31T14:03:20Z",
+            "view_count": 9480,
+            "duration_sec": 24
           }
         ]
       }
@@ -1379,7 +1379,7 @@
             "channel_id": "UCLBWR5uOQECHHa-5JB0Uosg",
             "thumbnail": "https://i.ytimg.com/vi/a1c-9ytP-ck/maxresdefault.jpg",
             "published_at": "2025-06-25T14:44:08Z",
-            "view_count": 4050632,
+            "view_count": 4050970,
             "duration_sec": 43
           },
           {
@@ -1390,7 +1390,7 @@
             "channel_id": "UCM7lS3kI_xnDCdWndUybZRA",
             "thumbnail": "https://i.ytimg.com/vi/6hs6oblzz5U/maxresdefault.jpg",
             "published_at": "2025-02-12T00:24:48Z",
-            "view_count": 2811783,
+            "view_count": 2813294,
             "duration_sec": 19
           },
           {
@@ -1401,7 +1401,7 @@
             "channel_id": "UCx1OIJyENR699uuRFTzW8Kw",
             "thumbnail": "https://i.ytimg.com/vi/_N6Fvmp7vZY/maxresdefault.jpg",
             "published_at": "2026-09-12T11:12:36Z",
-            "view_count": 3947942,
+            "view_count": 3965524,
             "duration_sec": 37
           },
           {
@@ -1412,7 +1412,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/_-feCb7Ns28/maxresdefault.jpg",
             "published_at": "2025-01-16T09:52:48Z",
-            "view_count": 2278763,
+            "view_count": 2279636,
             "duration_sec": 36
           },
           {
@@ -1423,7 +1423,7 @@
             "channel_id": "UCM7lS3kI_xnDCdWndUybZRA",
             "thumbnail": "https://i.ytimg.com/vi/oqWwbEjrGlU/maxresdefault.jpg",
             "published_at": "2025-03-25T00:48:30Z",
-            "view_count": 3387685,
+            "view_count": 3388614,
             "duration_sec": 20
           },
           {
@@ -1434,7 +1434,7 @@
             "channel_id": "UCGtY9qyrQqqPlkNqAwccjNQ",
             "thumbnail": "https://i.ytimg.com/vi/8nXwc3jOUE0/maxresdefault.jpg",
             "published_at": "2023-11-17T09:00:12Z",
-            "view_count": 1998446,
+            "view_count": 2000187,
             "duration_sec": 60
           },
           {
@@ -1445,7 +1445,7 @@
             "channel_id": "UCQQIP6ObL4Yjc-k1sJXXOZQ",
             "thumbnail": "https://i.ytimg.com/vi/UFVCoOBXDSk/maxresdefault.jpg",
             "published_at": "2025-08-17T10:07:43Z",
-            "view_count": 3393450,
+            "view_count": 3395123,
             "duration_sec": 28
           },
           {
@@ -1456,7 +1456,7 @@
             "channel_id": "UCee0BeImr58yy51zWCBQdaA",
             "thumbnail": "https://i.ytimg.com/vi/fvPcVUHYroo/maxresdefault.jpg",
             "published_at": "2025-05-18T11:01:00Z",
-            "view_count": 2687898,
+            "view_count": 2688637,
             "duration_sec": 20
           }
         ],
@@ -1469,7 +1469,7 @@
             "channel_id": "UC_k7rzJqykO6TnhBXbTPSiw",
             "thumbnail": "https://i.ytimg.com/vi/fVAD0tnlnwQ/maxresdefault.jpg",
             "published_at": "2025-02-14T09:37:35Z",
-            "view_count": 3869566,
+            "view_count": 3869589,
             "duration_sec": 52
           },
           {
@@ -1480,7 +1480,7 @@
             "channel_id": "UCQQIP6ObL4Yjc-k1sJXXOZQ",
             "thumbnail": "https://i.ytimg.com/vi/UFVCoOBXDSk/maxresdefault.jpg",
             "published_at": "2025-08-17T10:07:43Z",
-            "view_count": 3393450,
+            "view_count": 3395123,
             "duration_sec": 28
           },
           {
@@ -1491,7 +1491,7 @@
             "channel_id": "UCpANROseo-Ydh7zIhkKZedQ",
             "thumbnail": "https://i.ytimg.com/vi/ucSCczFBYyU/maxresdefault.jpg",
             "published_at": "2026-09-04T11:29:49Z",
-            "view_count": 1311849,
+            "view_count": 1318165,
             "duration_sec": 20
           },
           {
@@ -1502,7 +1502,7 @@
             "channel_id": "UCCqQClDDZpUrux3F2vrKwnw",
             "thumbnail": "https://i.ytimg.com/vi/leZmJq0ngds/maxresdefault.jpg",
             "published_at": "2024-08-20T10:56:52Z",
-            "view_count": 166035,
+            "view_count": 166036,
             "duration_sec": 32
           },
           {
@@ -1513,7 +1513,7 @@
             "channel_id": "UCkEWsTetbUuGDg_O1S5UVBg",
             "thumbnail": "https://i.ytimg.com/vi/6crSVPt6y9A/maxresdefault.jpg",
             "published_at": "2025-10-23T11:21:39Z",
-            "view_count": 264520,
+            "view_count": 264801,
             "duration_sec": 29
           },
           {
@@ -1524,7 +1524,7 @@
             "channel_id": "UCkEWsTetbUuGDg_O1S5UVBg",
             "thumbnail": "https://i.ytimg.com/vi/X1QLEBqY8rc/maxresdefault.jpg",
             "published_at": "2025-10-22T11:12:08Z",
-            "view_count": 242082,
+            "view_count": 242313,
             "duration_sec": 28
           },
           {
@@ -1535,19 +1535,19 @@
             "channel_id": "UCr-eqQLouqEhhueLukC82SA",
             "thumbnail": "https://i.ytimg.com/vi/McGeecRjCh0/maxresdefault.jpg",
             "published_at": "2025-10-26T02:15:31Z",
-            "view_count": 188595,
+            "view_count": 189180,
             "duration_sec": 16
           },
           {
-            "id": "Vru-jEFqu4w",
-            "url": "https://www.youtube.com/shorts/Vru-jEFqu4w",
-            "title": "전직 정비사도 놀란 돈 안 드는 자동차 관리 꿀팁  !!!    #자동차관리 #정비꿀팁 #삶의질상승 #초보운전 #내돈내산 #꿀템추천 #유용한정보 #자동차스타그램 #자동차수리",
-            "channel": "버즈팡(BuzzPang)",
-            "channel_id": "UCasyPdXba-fBfm2aY_EZfuw",
-            "thumbnail": "https://i.ytimg.com/vi/Vru-jEFqu4w/maxresdefault.jpg",
-            "published_at": "2026-01-23T05:50:00Z",
-            "view_count": 100730,
-            "duration_sec": 31
+            "id": "Zwa-s5vnrW4",
+            "url": "https://www.youtube.com/shorts/Zwa-s5vnrW4",
+            "title": "이거 모르면 그냥 돈 버리는 거예요",
+            "channel": "Home Deco Lab",
+            "channel_id": "UC4kLXUHTHoBgOwCs8S7dJjQ",
+            "thumbnail": "https://i.ytimg.com/vi/Zwa-s5vnrW4/maxresdefault.jpg",
+            "published_at": "2026-03-11T12:59:33Z",
+            "view_count": 56093,
+            "duration_sec": 24
           }
         ],
         "운전 필수템": [
@@ -1559,7 +1559,7 @@
             "channel_id": "UCEe_CMZMc409M8S9qvsU0hQ",
             "thumbnail": "https://i.ytimg.com/vi/Hw1w5-zkyJY/maxresdefault.jpg",
             "published_at": "2023-08-06T10:07:05Z",
-            "view_count": 7201306,
+            "view_count": 7203804,
             "duration_sec": 41
           },
           {
@@ -1570,7 +1570,7 @@
             "channel_id": "UC2kbfi0m6l7qhOCqbJErp6w",
             "thumbnail": "https://i.ytimg.com/vi/dooSbK00WCs/maxresdefault.jpg",
             "published_at": "2023-05-31T11:14:33Z",
-            "view_count": 2874859,
+            "view_count": 2875059,
             "duration_sec": 46
           },
           {
@@ -1581,7 +1581,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/_-feCb7Ns28/maxresdefault.jpg",
             "published_at": "2025-01-16T09:52:48Z",
-            "view_count": 2278806,
+            "view_count": 2279636,
             "duration_sec": 36
           },
           {
@@ -1592,7 +1592,7 @@
             "channel_id": "UCM7lS3kI_xnDCdWndUybZRA",
             "thumbnail": "https://i.ytimg.com/vi/oqWwbEjrGlU/maxresdefault.jpg",
             "published_at": "2025-03-25T00:48:30Z",
-            "view_count": 3387685,
+            "view_count": 3388614,
             "duration_sec": 20
           },
           {
@@ -1603,7 +1603,7 @@
             "channel_id": "UCQQIP6ObL4Yjc-k1sJXXOZQ",
             "thumbnail": "https://i.ytimg.com/vi/UFVCoOBXDSk/maxresdefault.jpg",
             "published_at": "2025-08-17T10:07:43Z",
-            "view_count": 3393504,
+            "view_count": 3395123,
             "duration_sec": 28
           },
           {
@@ -1614,7 +1614,7 @@
             "channel_id": "UCF24NMvY6K0wUUaRR2jscQA",
             "thumbnail": "https://i.ytimg.com/vi/kGCEfNdYvKg/maxresdefault.jpg",
             "published_at": "2026-08-27T11:00:11Z",
-            "view_count": 1560879,
+            "view_count": 1560894,
             "duration_sec": 44
           },
           {
@@ -1625,7 +1625,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/P7UHpZ-H3qo/maxresdefault.jpg",
             "published_at": "2025-07-05T09:27:00Z",
-            "view_count": 1589488,
+            "view_count": 1589546,
             "duration_sec": 29
           },
           {
@@ -1636,7 +1636,7 @@
             "channel_id": "UCB9jrfYDC-70m4DWXaSuEsg",
             "thumbnail": "https://i.ytimg.com/vi/m_FAFQwCSlE/maxresdefault.jpg",
             "published_at": "2025-11-17T08:30:26Z",
-            "view_count": 1743459,
+            "view_count": 1743476,
             "duration_sec": 11
           }
         ],
@@ -1649,7 +1649,7 @@
             "channel_id": "UC4yP9ste_06nhn2Ph-vjc9g",
             "thumbnail": "https://i.ytimg.com/vi/ZQeZ5MFr2go/maxresdefault.jpg",
             "published_at": "2025-04-21T06:24:35Z",
-            "view_count": 6462322,
+            "view_count": 6462445,
             "duration_sec": 60
           },
           {
@@ -1660,8 +1660,19 @@
             "channel_id": "UC_k7rzJqykO6TnhBXbTPSiw",
             "thumbnail": "https://i.ytimg.com/vi/fVAD0tnlnwQ/maxresdefault.jpg",
             "published_at": "2025-02-14T09:37:35Z",
-            "view_count": 3869563,
+            "view_count": 3869589,
             "duration_sec": 52
+          },
+          {
+            "id": "eSeKUtRpu2w",
+            "url": "https://www.youtube.com/shorts/eSeKUtRpu2w",
+            "title": "자동으로 펼치고 접힌다고? #차량용품 #차량꿀템",
+            "channel": "안녕형들",
+            "channel_id": "UCB9jrfYDC-70m4DWXaSuEsg",
+            "thumbnail": "https://i.ytimg.com/vi/eSeKUtRpu2w/maxresdefault.jpg",
+            "published_at": "2025-04-24T09:45:07Z",
+            "view_count": 5643674,
+            "duration_sec": 11
           },
           {
             "id": "a1c-9ytP-ck",
@@ -1671,19 +1682,8 @@
             "channel_id": "UCLBWR5uOQECHHa-5JB0Uosg",
             "thumbnail": "https://i.ytimg.com/vi/a1c-9ytP-ck/maxresdefault.jpg",
             "published_at": "2025-06-25T14:44:08Z",
-            "view_count": 4050649,
+            "view_count": 4050970,
             "duration_sec": 43
-          },
-          {
-            "id": "6hs6oblzz5U",
-            "url": "https://www.youtube.com/shorts/6hs6oblzz5U",
-            "title": "차에 이거 어때요? #차량용품 #엠비언트라이트 #문콕방지",
-            "channel": "남자마켓",
-            "channel_id": "UCM7lS3kI_xnDCdWndUybZRA",
-            "thumbnail": "https://i.ytimg.com/vi/6hs6oblzz5U/maxresdefault.jpg",
-            "published_at": "2025-02-12T00:24:48Z",
-            "view_count": 2811782,
-            "duration_sec": 19
           },
           {
             "id": "_N6Fvmp7vZY",
@@ -1693,7 +1693,7 @@
             "channel_id": "UCx1OIJyENR699uuRFTzW8Kw",
             "thumbnail": "https://i.ytimg.com/vi/_N6Fvmp7vZY/maxresdefault.jpg",
             "published_at": "2026-09-12T11:12:36Z",
-            "view_count": 3947942,
+            "view_count": 3965524,
             "duration_sec": 37
           },
           {
@@ -1704,7 +1704,7 @@
             "channel_id": "UCao4qHQPcLZSRbRdsrrFRYw",
             "thumbnail": "https://i.ytimg.com/vi/fsjL5TY7NWM/maxresdefault.jpg",
             "published_at": "2023-05-15T12:00:33Z",
-            "view_count": 1857265,
+            "view_count": 1857361,
             "duration_sec": 36
           },
           {
@@ -1715,7 +1715,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/_-feCb7Ns28/maxresdefault.jpg",
             "published_at": "2025-01-16T09:52:48Z",
-            "view_count": 2278814,
+            "view_count": 2279636,
             "duration_sec": 36
           },
           {
@@ -1726,7 +1726,7 @@
             "channel_id": "UCM7lS3kI_xnDCdWndUybZRA",
             "thumbnail": "https://i.ytimg.com/vi/oqWwbEjrGlU/maxresdefault.jpg",
             "published_at": "2025-03-25T00:48:30Z",
-            "view_count": 3387712,
+            "view_count": 3388614,
             "duration_sec": 20
           }
         ],
@@ -1757,7 +1757,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/_-feCb7Ns28/maxresdefault.jpg",
             "published_at": "2025-01-16T09:52:48Z",
-            "view_count": 2278763,
+            "view_count": 2279636,
             "duration_sec": 36
           },
           {
@@ -1768,7 +1768,7 @@
             "channel_id": "UCGNEWJx_rlL7FSMB6hFN5cQ",
             "thumbnail": "https://i.ytimg.com/vi/wKeoQvGBZdM/maxresdefault.jpg",
             "published_at": "2025-05-27T09:15:12Z",
-            "view_count": 3521040,
+            "view_count": 3521427,
             "duration_sec": 28
           },
           {
@@ -1779,7 +1779,7 @@
             "channel_id": "UC10VmRPcobz057_MWmT8Q1w",
             "thumbnail": "https://i.ytimg.com/vi/lG-4ThRifGg/maxresdefault.jpg",
             "published_at": "2025-06-27T23:00:49Z",
-            "view_count": 2434673,
+            "view_count": 2436944,
             "duration_sec": 22
           },
           {
@@ -1790,7 +1790,7 @@
             "channel_id": "UC2bN1vE7esxNXhBSYIHzQwg",
             "thumbnail": "https://i.ytimg.com/vi/xX87g5SGWbo/maxresdefault.jpg",
             "published_at": "2024-12-21T10:30:22Z",
-            "view_count": 1362996,
+            "view_count": 1363139,
             "duration_sec": 48
           },
           {
@@ -1801,7 +1801,7 @@
             "channel_id": "UCZdZD_q4xh-8gKgWX949Yvg",
             "thumbnail": "https://i.ytimg.com/vi/U4Y5wu55G-k/maxresdefault.jpg",
             "published_at": "2024-08-28T10:04:33Z",
-            "view_count": 857852,
+            "view_count": 857931,
             "duration_sec": 60
           },
           {
@@ -1812,7 +1812,7 @@
             "channel_id": "UCk-Y9lv2UGfTfkfNw0j3WPQ",
             "thumbnail": "https://i.ytimg.com/vi/43PHrBkK1vQ/maxresdefault.jpg",
             "published_at": "2024-11-21T09:30:03Z",
-            "view_count": 903212,
+            "view_count": 903343,
             "duration_sec": 51
           },
           {
@@ -1823,7 +1823,7 @@
             "channel_id": "UC24sDROiLwVx-8_6TspZI8w",
             "thumbnail": "https://i.ytimg.com/vi/FXyHK5q9LaI/maxresdefault.jpg",
             "published_at": "2024-02-06T10:20:27Z",
-            "view_count": 859864,
+            "view_count": 860508,
             "duration_sec": 30
           },
           {
@@ -1834,7 +1834,7 @@
             "channel_id": "UCF8s94lu9ijf1yHis5jFpgw",
             "thumbnail": "https://i.ytimg.com/vi/n-SnnDrobLE/maxresdefault.jpg",
             "published_at": "2025-07-15T22:00:55Z",
-            "view_count": 791826,
+            "view_count": 791851,
             "duration_sec": 41
           }
         ],
@@ -1847,7 +1847,7 @@
             "channel_id": "UCvoaqFUsRbiInhmDUfYwyqA",
             "thumbnail": "https://i.ytimg.com/vi/pvJffthBRGg/maxresdefault.jpg",
             "published_at": "2024-08-04T13:12:47Z",
-            "view_count": 1426913,
+            "view_count": 1427461,
             "duration_sec": 46
           },
           {
@@ -1858,7 +1858,7 @@
             "channel_id": "UCw_hMpIIuv_NPs-ZZXTsv_Q",
             "thumbnail": "https://i.ytimg.com/vi/PlJd1FLvLuI/maxresdefault.jpg",
             "published_at": "2025-11-15T05:55:30Z",
-            "view_count": 1572683,
+            "view_count": 1572792,
             "duration_sec": 50
           },
           {
@@ -1880,7 +1880,7 @@
             "channel_id": "UCya2PQR4H4fxZSMLO81NfEQ",
             "thumbnail": "https://i.ytimg.com/vi/FatQ5z-pxes/maxresdefault.jpg",
             "published_at": "2026-09-14T09:00:39Z",
-            "view_count": 995727,
+            "view_count": 995784,
             "duration_sec": 10
           },
           {
@@ -1902,44 +1902,33 @@
             "channel_id": "UCxthUNFu-GWQZ0YE9AnIetg",
             "thumbnail": "https://i.ytimg.com/vi/oDP1aNeUTK4/maxresdefault.jpg",
             "published_at": "2025-04-28T11:33:12Z",
-            "view_count": 259129,
+            "view_count": 259130,
             "duration_sec": 59
           },
           {
-            "id": "v7v4jmzez6s",
-            "url": "https://www.youtube.com/shorts/v7v4jmzez6s",
-            "title": "집사 필수 시청! 고양이 모래 종류별 찐 후기 🐾#카사바모래 #고양이모래 #쿠팡추천",
-            "channel": "cutepol",
-            "channel_id": "UCjDsEdCadLPpZj9LA2onJEg",
-            "thumbnail": "https://i.ytimg.com/vi/v7v4jmzez6s/maxresdefault.jpg",
-            "published_at": "2026-11-17T10:23:28Z",
-            "view_count": 28794,
-            "duration_sec": 35
+            "id": "Bx35Z4fvkWg",
+            "url": "https://www.youtube.com/shorts/Bx35Z4fvkWg",
+            "title": "고양이에게도 통하는 다이소 #리뷰 #다이소 #고양이 #집사 #shorts",
+            "channel": "이상한 아이들",
+            "channel_id": "UCw5ZmESgiQK4jdbPxVcdDXg",
+            "thumbnail": "https://i.ytimg.com/vi/Bx35Z4fvkWg/maxresdefault.jpg",
+            "published_at": "2023-02-24T02:11:00Z",
+            "view_count": 58998,
+            "duration_sec": 59
           },
           {
-            "id": "yxSSfRMx5mU",
-            "url": "https://www.youtube.com/shorts/yxSSfRMx5mU",
-            "title": "LG 에어로캣타워 리뷰｜고양이를 위한 공기청정기? 직접 써봤습니다",
-            "channel": "가전친구",
-            "channel_id": "UC5q-FQXH8qCkPyUoBUDfmaA",
-            "thumbnail": "https://i.ytimg.com/vi/yxSSfRMx5mU/maxresdefault.jpg",
-            "published_at": "2026-07-12T02:30:37Z",
-            "view_count": 22971,
-            "duration_sec": 16
+            "id": "lPDr1aqhBaY",
+            "url": "https://www.youtube.com/shorts/lPDr1aqhBaY",
+            "title": "고양이도 집사도 만족 스마트 화장실의 혁신👆프로필 링크에 구매처 있어요👆 690번 자동 고양이 화장실#꿀템 #살림템 #자취템 #고양이 #고양이화장실 #고양이자동화장실",
+            "channel": "혼자산다",
+            "channel_id": "UCh21yGJ3qwLqqMfyZ15EHtw",
+            "thumbnail": "https://i.ytimg.com/vi/lPDr1aqhBaY/maxresdefault.jpg",
+            "published_at": "2025-06-06T08:35:01Z",
+            "view_count": 103739,
+            "duration_sec": 14
           }
         ],
         "반려견 삶의 질 상승템": [
-          {
-            "id": "RNoAqCTxhqQ",
-            "url": "https://www.youtube.com/shorts/RNoAqCTxhqQ",
-            "title": "안내견과 우영우 인사하기 #shorts",
-            "channel": "시시각각 (Ju Hye)",
-            "channel_id": "UC5Z6OD7y3Bb07ER6V8TAaEQ",
-            "thumbnail": "https://i.ytimg.com/vi/RNoAqCTxhqQ/maxresdefault.jpg",
-            "published_at": "2022-08-02T08:09:16Z",
-            "view_count": 693145,
-            "duration_sec": 9
-          },
           {
             "id": "zB6av0AOOYs",
             "url": "https://www.youtube.com/shorts/zB6av0AOOYs",
@@ -1948,7 +1937,7 @@
             "channel_id": "UCb3RcfZTXh4_ZMZy-sLaLPw",
             "thumbnail": "https://i.ytimg.com/vi/zB6av0AOOYs/maxresdefault.jpg",
             "published_at": "2024-12-29T11:30:38Z",
-            "view_count": 684653,
+            "view_count": 684655,
             "duration_sec": 57
           },
           {
@@ -1959,7 +1948,7 @@
             "channel_id": "UCo4ic76lHpUlv9ETNxF3FpQ",
             "thumbnail": "https://i.ytimg.com/vi/LypnHa7XZ6I/maxresdefault.jpg",
             "published_at": "2026-02-23T08:30:19Z",
-            "view_count": 617689,
+            "view_count": 617696,
             "duration_sec": 19
           },
           {
@@ -1970,7 +1959,7 @@
             "channel_id": "UC73KXJmNs-Ebbi7meGeDLMg",
             "thumbnail": "https://i.ytimg.com/vi/JKBv4HN-IEI/maxresdefault.jpg",
             "published_at": "2024-09-24T02:02:00Z",
-            "view_count": 228811,
+            "view_count": 228950,
             "duration_sec": 21
           },
           {
@@ -1992,7 +1981,7 @@
             "channel_id": "UCr-eqQLouqEhhueLukC82SA",
             "thumbnail": "https://i.ytimg.com/vi/McGeecRjCh0/maxresdefault.jpg",
             "published_at": "2025-10-26T02:15:31Z",
-            "view_count": 188595,
+            "view_count": 189180,
             "duration_sec": 16
           },
           {
@@ -2003,7 +1992,7 @@
             "channel_id": "UCFuMPPmNvRAVIqYlAO5v_vg",
             "thumbnail": "https://i.ytimg.com/vi/Ez1Y8hB2SIw/maxresdefault.jpg",
             "published_at": "2026-09-01T11:42:28Z",
-            "view_count": 144605,
+            "view_count": 144714,
             "duration_sec": 24
           },
           {
@@ -2014,8 +2003,19 @@
             "channel_id": "UClDVrsWD6ef9wuq-1BovYuw",
             "thumbnail": "https://i.ytimg.com/vi/-T9X5_3qJ78/maxresdefault.jpg",
             "published_at": "2025-05-26T03:13:07Z",
-            "view_count": 131470,
+            "view_count": 132508,
             "duration_sec": 17
+          },
+          {
+            "id": "eRgbMjZRIss",
+            "url": "https://www.youtube.com/shorts/eRgbMjZRIss",
+            "title": "집사 삶의 질 200% 상승시킨 강아지 배변판 추천",
+            "channel": "펫로그",
+            "channel_id": "UC2-5ARqbSa8XYs8k_M5RZCA",
+            "thumbnail": "https://i.ytimg.com/vi/eRgbMjZRIss/maxresdefault.jpg",
+            "published_at": "2026-10-24T02:06:18Z",
+            "view_count": 119371,
+            "duration_sec": 28
           }
         ],
         "가성비 애완용품 추천": [
@@ -2027,7 +2027,7 @@
             "channel_id": "UCGNEWJx_rlL7FSMB6hFN5cQ",
             "thumbnail": "https://i.ytimg.com/vi/wTXSVphDvJ4/maxresdefault.jpg",
             "published_at": "2024-01-15T09:00:41Z",
-            "view_count": 389306,
+            "view_count": 389398,
             "duration_sec": 41
           },
           {
@@ -2038,7 +2038,7 @@
             "channel_id": "UCf4k4mGfYO-stEL2Jpi-ePA",
             "thumbnail": "https://i.ytimg.com/vi/XO7b1zsCs80/maxresdefault.jpg",
             "published_at": "2022-05-02T05:08:30Z",
-            "view_count": 230600,
+            "view_count": 230604,
             "duration_sec": 60
           },
           {
@@ -2049,7 +2049,7 @@
             "channel_id": "UCOTNpCzBArLB1OsWAyeRQdw",
             "thumbnail": "https://i.ytimg.com/vi/4gbxzqSKnGQ/maxresdefault.jpg",
             "published_at": "2024-03-08T13:23:45Z",
-            "view_count": 276866,
+            "view_count": 277123,
             "duration_sec": 39
           },
           {
@@ -2060,7 +2060,7 @@
             "channel_id": "UClRuQzScjzPwukrMIAPKM2w",
             "thumbnail": "https://i.ytimg.com/vi/8UiyMiBK5WM/hqdefault.jpg",
             "published_at": "2022-09-09T08:17:08Z",
-            "view_count": 161633,
+            "view_count": 161635,
             "duration_sec": 46
           },
           {
@@ -2071,7 +2071,7 @@
             "channel_id": "UCcOtgBsUzEqHKiHfOoBKOwg",
             "thumbnail": "https://i.ytimg.com/vi/grOWzht2iJs/maxresdefault.jpg",
             "published_at": "2025-05-22T09:01:07Z",
-            "view_count": 166280,
+            "view_count": 166368,
             "duration_sec": 33
           },
           {
@@ -2082,7 +2082,7 @@
             "channel_id": "UCHGKI0-aSOFYxYiUm3soeYA",
             "thumbnail": "https://i.ytimg.com/vi/eVJa9o3r5nI/maxresdefault.jpg",
             "published_at": "2025-04-16T08:29:09Z",
-            "view_count": 157487,
+            "view_count": 157724,
             "duration_sec": 31
           },
           {
@@ -2093,7 +2093,7 @@
             "channel_id": "UC5vYR2CFF4364oi5l6CWRjA",
             "thumbnail": "https://i.ytimg.com/vi/HbXlN0qpcCA/maxresdefault.jpg",
             "published_at": "2025-07-28T00:00:28Z",
-            "view_count": 141810,
+            "view_count": 142414,
             "duration_sec": 14
           },
           {
@@ -2104,7 +2104,7 @@
             "channel_id": "UCcOtgBsUzEqHKiHfOoBKOwg",
             "thumbnail": "https://i.ytimg.com/vi/PL31hJFRbwc/maxresdefault.jpg",
             "published_at": "2025-09-03T09:00:39Z",
-            "view_count": 77262,
+            "view_count": 77447,
             "duration_sec": 33
           }
         ],
@@ -2117,7 +2117,7 @@
             "channel_id": "UCtYHCl8yhhvpWfcvdA_sCVg",
             "thumbnail": "https://i.ytimg.com/vi/LVNN4dsS_BA/maxresdefault.jpg",
             "published_at": "2022-10-19T09:00:19Z",
-            "view_count": 2539423,
+            "view_count": 2539456,
             "duration_sec": 52
           },
           {
@@ -2128,7 +2128,7 @@
             "channel_id": "UCGNEWJx_rlL7FSMB6hFN5cQ",
             "thumbnail": "https://i.ytimg.com/vi/wKeoQvGBZdM/maxresdefault.jpg",
             "published_at": "2025-05-27T09:15:12Z",
-            "view_count": 3521040,
+            "view_count": 3521427,
             "duration_sec": 28
           },
           {
@@ -2139,7 +2139,7 @@
             "channel_id": "UCRbEiUpp2qOGjYW2KpDnsDw",
             "thumbnail": "https://i.ytimg.com/vi/UMvE6scg98E/maxresdefault.jpg",
             "published_at": "2024-09-10T02:52:57Z",
-            "view_count": 1730296,
+            "view_count": 1730660,
             "duration_sec": 23
           },
           {
@@ -2150,7 +2150,7 @@
             "channel_id": "UCvoaqFUsRbiInhmDUfYwyqA",
             "thumbnail": "https://i.ytimg.com/vi/pvJffthBRGg/maxresdefault.jpg",
             "published_at": "2024-08-04T13:12:47Z",
-            "view_count": 1426910,
+            "view_count": 1427421,
             "duration_sec": 46
           },
           {
@@ -2161,7 +2161,7 @@
             "channel_id": "UCxVaWNEWX2OKuQNeXfiwBPA",
             "thumbnail": "https://i.ytimg.com/vi/h3UaZnKyy2g/maxresdefault.jpg",
             "published_at": "2024-11-19T09:00:42Z",
-            "view_count": 1259344,
+            "view_count": 1259515,
             "duration_sec": 57
           },
           {
@@ -2172,7 +2172,7 @@
             "channel_id": "UCGNEWJx_rlL7FSMB6hFN5cQ",
             "thumbnail": "https://i.ytimg.com/vi/w8BjYmZyiKE/maxresdefault.jpg",
             "published_at": "2024-08-16T05:00:37Z",
-            "view_count": 932828,
+            "view_count": 933494,
             "duration_sec": 31
           },
           {
@@ -2183,7 +2183,7 @@
             "channel_id": "UCZiAzUFMSAPBtPiQthepUdg",
             "thumbnail": "https://i.ytimg.com/vi/hwrdAX89cBw/maxresdefault.jpg",
             "published_at": "2025-06-12T10:10:00Z",
-            "view_count": 1531764,
+            "view_count": 1534994,
             "duration_sec": 18
           },
           {
@@ -2194,7 +2194,7 @@
             "channel_id": "UCxVaWNEWX2OKuQNeXfiwBPA",
             "thumbnail": "https://i.ytimg.com/vi/y2IPGKND8ug/maxresdefault.jpg",
             "published_at": "2025-09-07T11:36:35Z",
-            "view_count": 1434899,
+            "view_count": 1434975,
             "duration_sec": 60
           }
         ]
@@ -2212,7 +2212,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/P4jyoe8I49Q/maxresdefault.jpg",
             "published_at": "2025-04-10T10:05:56Z",
-            "view_count": 8577609,
+            "view_count": 8582431,
             "duration_sec": 50
           },
           {
@@ -2223,7 +2223,7 @@
             "channel_id": "UCkEWsTetbUuGDg_O1S5UVBg",
             "thumbnail": "https://i.ytimg.com/vi/80Zj1cP4tnE/maxresdefault.jpg",
             "published_at": "2023-08-22T02:02:00Z",
-            "view_count": 4037852,
+            "view_count": 4038413,
             "duration_sec": 22
           },
           {
@@ -2234,7 +2234,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/GcHbMjfC3OQ/maxresdefault.jpg",
             "published_at": "2024-12-25T11:43:02Z",
-            "view_count": 4103246,
+            "view_count": 4104274,
             "duration_sec": 36
           },
           {
@@ -2245,7 +2245,7 @@
             "channel_id": "UC0nlCnZUsKo5wgtyNLtEhTw",
             "thumbnail": "https://i.ytimg.com/vi/iRMMUTmJ4EU/maxresdefault.jpg",
             "published_at": "2024-07-28T12:35:00Z",
-            "view_count": 1960040,
+            "view_count": 1960379,
             "duration_sec": 18
           },
           {
@@ -2256,7 +2256,7 @@
             "channel_id": "UCriQUcHhSLyZkJ7kUlsvUHQ",
             "thumbnail": "https://i.ytimg.com/vi/Lgdlw-YhNfU/maxresdefault.jpg",
             "published_at": "2025-09-24T13:00:50Z",
-            "view_count": 3442117,
+            "view_count": 3442164,
             "duration_sec": 26
           },
           {
@@ -2278,7 +2278,7 @@
             "channel_id": "UCee0BeImr58yy51zWCBQdaA",
             "thumbnail": "https://i.ytimg.com/vi/fvPcVUHYroo/maxresdefault.jpg",
             "published_at": "2025-05-18T11:01:00Z",
-            "view_count": 2687898,
+            "view_count": 2688637,
             "duration_sec": 20
           },
           {
@@ -2289,7 +2289,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/r7BT1EldrXU/maxresdefault.jpg",
             "published_at": "2025-05-29T11:36:28Z",
-            "view_count": 2211121,
+            "view_count": 2211966,
             "duration_sec": 35
           }
         ],
@@ -2302,7 +2302,7 @@
             "channel_id": "UCc4cLwPVVn7i_lc2VQHDeYg",
             "thumbnail": "https://i.ytimg.com/vi/q6EUobhgrMo/maxresdefault.jpg",
             "published_at": "2023-05-26T08:14:00Z",
-            "view_count": 1843072,
+            "view_count": 1843146,
             "duration_sec": 59
           },
           {
@@ -2313,7 +2313,7 @@
             "channel_id": "UCEUSANZNPXY1JsBoqhQIgxQ",
             "thumbnail": "https://i.ytimg.com/vi/FGEDfrRTFRk/maxresdefault.jpg",
             "published_at": "2025-05-20T13:00:19Z",
-            "view_count": 3636564,
+            "view_count": 3637009,
             "duration_sec": 38
           },
           {
@@ -2324,7 +2324,7 @@
             "channel_id": "UC24sDROiLwVx-8_6TspZI8w",
             "thumbnail": "https://i.ytimg.com/vi/igQquBXnXc0/maxresdefault.jpg",
             "published_at": "2023-12-05T03:53:29Z",
-            "view_count": 1682087,
+            "view_count": 1683218,
             "duration_sec": 57
           },
           {
@@ -2335,7 +2335,7 @@
             "channel_id": "UCX0Qk4QtPOlEwBmsbIG4vOg",
             "thumbnail": "https://i.ytimg.com/vi/gxqw1OcyMbQ/maxresdefault.jpg",
             "published_at": "2023-10-27T05:00:19Z",
-            "view_count": 1160473,
+            "view_count": 1160554,
             "duration_sec": 58
           },
           {
@@ -2346,7 +2346,7 @@
             "channel_id": "UC-hZw14URZrz8rjDNqLepWA",
             "thumbnail": "https://i.ytimg.com/vi/CJ7EqSZF0mY/maxresdefault.jpg",
             "published_at": "2023-08-21T03:00:03Z",
-            "view_count": 1008398,
+            "view_count": 1008590,
             "duration_sec": 37
           },
           {
@@ -2357,7 +2357,7 @@
             "channel_id": "UCTSs2gvSKmbJ3sEJPxbsNHQ",
             "thumbnail": "https://i.ytimg.com/vi/YaCWZpnsAr8/maxresdefault.jpg",
             "published_at": "2024-05-28T13:59:27Z",
-            "view_count": 1051656,
+            "view_count": 1052679,
             "duration_sec": 48
           },
           {
@@ -2368,7 +2368,7 @@
             "channel_id": "UC24sDROiLwVx-8_6TspZI8w",
             "thumbnail": "https://i.ytimg.com/vi/FXyHK5q9LaI/maxresdefault.jpg",
             "published_at": "2024-02-06T10:20:27Z",
-            "view_count": 859864,
+            "view_count": 860481,
             "duration_sec": 30
           },
           {
@@ -2379,11 +2379,22 @@
             "channel_id": "UClPeyEuddqcik9itdDouVig",
             "thumbnail": "https://i.ytimg.com/vi/sEnJcPkMpJw/maxresdefault.jpg",
             "published_at": "2023-06-19T10:05:08Z",
-            "view_count": 483272,
+            "view_count": 483313,
             "duration_sec": 40
           }
         ],
         "캠핑 필수템 추천": [
+          {
+            "id": "btF6204veUk",
+            "url": "https://www.youtube.com/shorts/btF6204veUk",
+            "title": "이유없이 계속 쓰고싶은 .. 풀영상으로 확인하세요                                         #camping #캠핑 #캠핑필수템",
+            "channel": "워라벨튀 WLBT",
+            "channel_id": "UCp-ZsewiW3KYPed1wVrwifg",
+            "thumbnail": "https://i.ytimg.com/vi/btF6204veUk/maxresdefault.jpg",
+            "published_at": "2025-12-28T06:24:23Z",
+            "view_count": 68163959,
+            "duration_sec": 35
+          },
           {
             "id": "P4jyoe8I49Q",
             "url": "https://www.youtube.com/shorts/P4jyoe8I49Q",
@@ -2392,7 +2403,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/P4jyoe8I49Q/maxresdefault.jpg",
             "published_at": "2025-04-10T10:05:56Z",
-            "view_count": 8577598,
+            "view_count": 8582431,
             "duration_sec": 50
           },
           {
@@ -2403,19 +2414,8 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/GcHbMjfC3OQ/maxresdefault.jpg",
             "published_at": "2024-12-25T11:43:02Z",
-            "view_count": 4103233,
+            "view_count": 4104274,
             "duration_sec": 36
-          },
-          {
-            "id": "kakXplD7vO8",
-            "url": "https://www.youtube.com/shorts/kakXplD7vO8",
-            "title": "마켓 컬리 고인물 추천템 best 5! feat.내돈내산",
-            "channel": "에리쿠 홈 LE que Home",
-            "channel_id": "UCbd6uVbM2tDvPy2EFm-NuPA",
-            "thumbnail": "https://i.ytimg.com/vi/kakXplD7vO8/maxresdefault.jpg",
-            "published_at": "2024-10-19T13:00:58Z",
-            "view_count": 12000910,
-            "duration_sec": 60
           },
           {
             "id": "M00oFlexiV0",
@@ -2425,7 +2425,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/M00oFlexiV0/maxresdefault.jpg",
             "published_at": "2025-09-30T12:39:22Z",
-            "view_count": 5946296,
+            "view_count": 5948620,
             "duration_sec": 40
           },
           {
@@ -2436,19 +2436,8 @@
             "channel_id": "UCM7lS3kI_xnDCdWndUybZRA",
             "thumbnail": "https://i.ytimg.com/vi/6hs6oblzz5U/maxresdefault.jpg",
             "published_at": "2025-02-12T00:24:48Z",
-            "view_count": 2811783,
+            "view_count": 2813294,
             "duration_sec": 19
-          },
-          {
-            "id": "_N6Fvmp7vZY",
-            "url": "https://www.youtube.com/shorts/_N6Fvmp7vZY",
-            "title": "절대 후회없는 다이소 차량용품 추천2",
-            "channel": "카팁",
-            "channel_id": "UCx1OIJyENR699uuRFTzW8Kw",
-            "thumbnail": "https://i.ytimg.com/vi/_N6Fvmp7vZY/maxresdefault.jpg",
-            "published_at": "2026-09-12T11:12:36Z",
-            "view_count": 3947942,
-            "duration_sec": 37
           },
           {
             "id": "iRMMUTmJ4EU",
@@ -2458,7 +2447,7 @@
             "channel_id": "UC0nlCnZUsKo5wgtyNLtEhTw",
             "thumbnail": "https://i.ytimg.com/vi/iRMMUTmJ4EU/maxresdefault.jpg",
             "published_at": "2024-07-28T12:35:00Z",
-            "view_count": 1960043,
+            "view_count": 1960379,
             "duration_sec": 18
           },
           {
@@ -2469,8 +2458,19 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/_-feCb7Ns28/maxresdefault.jpg",
             "published_at": "2025-01-16T09:52:48Z",
-            "view_count": 2278806,
+            "view_count": 2279636,
             "duration_sec": 36
+          },
+          {
+            "id": "oqWwbEjrGlU",
+            "url": "https://www.youtube.com/shorts/oqWwbEjrGlU",
+            "title": "차량필수템 2가지 #차량용품 #차량꿀템",
+            "channel": "남자마켓",
+            "channel_id": "UCM7lS3kI_xnDCdWndUybZRA",
+            "thumbnail": "https://i.ytimg.com/vi/oqWwbEjrGlU/maxresdefault.jpg",
+            "published_at": "2025-03-25T00:48:30Z",
+            "view_count": 3388614,
+            "duration_sec": 20
           }
         ],
         "감성 캠핑 용품 추천": [
@@ -2482,7 +2482,7 @@
             "channel_id": "UC2JL4Vn_8XK71v9HZCkiQ8g",
             "thumbnail": "https://i.ytimg.com/vi/_yQhWEwBaKE/maxresdefault.jpg",
             "published_at": "2024-04-30T15:10:52Z",
-            "view_count": 5153481,
+            "view_count": 5153664,
             "duration_sec": 60
           },
           {
@@ -2493,7 +2493,7 @@
             "channel_id": "UC2JL4Vn_8XK71v9HZCkiQ8g",
             "thumbnail": "https://i.ytimg.com/vi/JSq5FiNZzr4/maxresdefault.jpg",
             "published_at": "2024-05-11T04:14:19Z",
-            "view_count": 3076950,
+            "view_count": 3077025,
             "duration_sec": 60
           },
           {
@@ -2504,7 +2504,7 @@
             "channel_id": "UCuLXFyZ0343LEFDoG7kABMg",
             "thumbnail": "https://i.ytimg.com/vi/IW55A18vEy4/maxresdefault.jpg",
             "published_at": "2024-08-01T02:21:02Z",
-            "view_count": 2268459,
+            "view_count": 2268567,
             "duration_sec": 56
           },
           {
@@ -2515,7 +2515,7 @@
             "channel_id": "UC24sDROiLwVx-8_6TspZI8w",
             "thumbnail": "https://i.ytimg.com/vi/igQquBXnXc0/maxresdefault.jpg",
             "published_at": "2023-12-05T03:53:29Z",
-            "view_count": 1682087,
+            "view_count": 1683218,
             "duration_sec": 57
           },
           {
@@ -2526,7 +2526,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/hFbs1vGnm6k/maxresdefault.jpg",
             "published_at": "2025-06-04T10:42:25Z",
-            "view_count": 2208571,
+            "view_count": 2208610,
             "duration_sec": 39
           },
           {
@@ -2537,7 +2537,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/MZn4-IQ0ct8/maxresdefault.jpg",
             "published_at": "2024-06-25T10:00:56Z",
-            "view_count": 970699,
+            "view_count": 970731,
             "duration_sec": 60
           },
           {
@@ -2548,7 +2548,7 @@
             "channel_id": "UC2JL4Vn_8XK71v9HZCkiQ8g",
             "thumbnail": "https://i.ytimg.com/vi/Nu7JiI5uttE/maxresdefault.jpg",
             "published_at": "2024-04-26T11:46:40Z",
-            "view_count": 796412,
+            "view_count": 796449,
             "duration_sec": 60
           },
           {
@@ -2559,7 +2559,7 @@
             "channel_id": "UC2JL4Vn_8XK71v9HZCkiQ8g",
             "thumbnail": "https://i.ytimg.com/vi/0DqFuEJnO0Q/maxresdefault.jpg",
             "published_at": "2024-05-22T14:59:50Z",
-            "view_count": 849795,
+            "view_count": 849849,
             "duration_sec": 60
           }
         ],
@@ -2572,8 +2572,19 @@
             "channel_id": "UCX2tu7HqLaZa-aNFGhUEaNQ",
             "thumbnail": "https://i.ytimg.com/vi/fj8xtVZ_a-4/maxresdefault.jpg",
             "published_at": "2023-10-14T10:15:02Z",
-            "view_count": 9484672,
+            "view_count": 9489061,
             "duration_sec": 20
+          },
+          {
+            "id": "VIK9VyHj-L4",
+            "url": "https://www.youtube.com/shorts/VIK9VyHj-L4",
+            "title": "현실적인 차박",
+            "channel": "S. C. Park",
+            "channel_id": "UCO2p3NEIlMTixWeCqMS98XA",
+            "thumbnail": "https://i.ytimg.com/vi/VIK9VyHj-L4/maxresdefault.jpg",
+            "published_at": "2022-03-04T22:31:32Z",
+            "view_count": 4593586,
+            "duration_sec": 15
           },
           {
             "id": "b8QQGeX6BgQ",
@@ -2583,7 +2594,7 @@
             "channel_id": "UCX2tu7HqLaZa-aNFGhUEaNQ",
             "thumbnail": "https://i.ytimg.com/vi/b8QQGeX6BgQ/maxresdefault.jpg",
             "published_at": "2023-02-07T10:38:26Z",
-            "view_count": 4109215,
+            "view_count": 4112489,
             "duration_sec": 16
           },
           {
@@ -2594,7 +2605,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/_-feCb7Ns28/maxresdefault.jpg",
             "published_at": "2025-01-16T09:52:48Z",
-            "view_count": 2278763,
+            "view_count": 2279636,
             "duration_sec": 36
           },
           {
@@ -2605,7 +2616,7 @@
             "channel_id": "UC15SefJxKbcFSlKTMx5AuxQ",
             "thumbnail": "https://i.ytimg.com/vi/iTVN1uEUn7E/maxresdefault.jpg",
             "published_at": "2024-12-28T09:36:51Z",
-            "view_count": 2318702,
+            "view_count": 2321346,
             "duration_sec": 22
           },
           {
@@ -2616,7 +2627,7 @@
             "channel_id": "UC24sDROiLwVx-8_6TspZI8w",
             "thumbnail": "https://i.ytimg.com/vi/igQquBXnXc0/maxresdefault.jpg",
             "published_at": "2023-12-05T03:53:29Z",
-            "view_count": 1682087,
+            "view_count": 1683218,
             "duration_sec": 57
           },
           {
@@ -2627,7 +2638,7 @@
             "channel_id": "UC25_kfKc8a1d1oHZYm9KKeA",
             "thumbnail": "https://i.ytimg.com/vi/faNuKtph8yQ/maxresdefault.jpg",
             "published_at": "2023-03-12T13:05:35Z",
-            "view_count": 1245112,
+            "view_count": 1245186,
             "duration_sec": 49
           },
           {
@@ -2638,19 +2649,8 @@
             "channel_id": "UCB9jrfYDC-70m4DWXaSuEsg",
             "thumbnail": "https://i.ytimg.com/vi/ACWUDjbvxI4/maxresdefault.jpg",
             "published_at": "2025-03-26T09:45:00Z",
-            "view_count": 1881893,
+            "view_count": 1882003,
             "duration_sec": 25
-          },
-          {
-            "id": "M03stOd7lfg",
-            "url": "https://www.youtube.com/shorts/M03stOd7lfg",
-            "title": "스텔스차박의 필수템 A must-have item for a stealth car camping #차박 #레이차박",
-            "channel": "레랑2you",
-            "channel_id": "UCUAy1-hhoDuoP3jCq4xlz2g",
-            "thumbnail": "https://i.ytimg.com/vi/M03stOd7lfg/maxresdefault.jpg",
-            "published_at": "2026-01-13T03:00:33Z",
-            "view_count": 1915024,
-            "duration_sec": 16
           }
         ]
       }
@@ -2667,7 +2667,7 @@
             "channel_id": "UC4yRTQLUM1TRvNa5BLp5oWA",
             "thumbnail": "https://i.ytimg.com/vi/uFMg2ROpK4w/maxresdefault.jpg",
             "published_at": "2024-02-26T09:26:17Z",
-            "view_count": 6836696,
+            "view_count": 6837616,
             "duration_sec": 20
           },
           {
@@ -2678,7 +2678,7 @@
             "channel_id": "UCFz7H96RXU_Kvrj4q3BN7aQ",
             "thumbnail": "https://i.ytimg.com/vi/T3U1u2yb6Go/maxresdefault.jpg",
             "published_at": "2026-06-24T09:35:35Z",
-            "view_count": 4419052,
+            "view_count": 4420330,
             "duration_sec": 54
           },
           {
@@ -2689,7 +2689,7 @@
             "channel_id": "UCvoaqFUsRbiInhmDUfYwyqA",
             "thumbnail": "https://i.ytimg.com/vi/4sqK3WKC6Bs/maxresdefault.jpg",
             "published_at": "2022-09-16T05:02:36Z",
-            "view_count": 2136141,
+            "view_count": 2136327,
             "duration_sec": 59
           },
           {
@@ -2700,7 +2700,7 @@
             "channel_id": "UC5TAPUuk8VNhfJiitpPmNFw",
             "thumbnail": "https://i.ytimg.com/vi/pszGYBiV4EQ/maxresdefault.jpg",
             "published_at": "2023-11-24T05:47:32Z",
-            "view_count": 2112521,
+            "view_count": 2112676,
             "duration_sec": 57
           },
           {
@@ -2711,7 +2711,7 @@
             "channel_id": "UCX3jtM9TQahir7OG1aakL5Q",
             "thumbnail": "https://i.ytimg.com/vi/dv0bvEs98f4/maxresdefault.jpg",
             "published_at": "2023-06-19T01:00:22Z",
-            "view_count": 1210244,
+            "view_count": 1210280,
             "duration_sec": 57
           },
           {
@@ -2722,7 +2722,7 @@
             "channel_id": "UCFmWS6ExbVnYPYA05JX_LnQ",
             "thumbnail": "https://i.ytimg.com/vi/qrc7fVtk92Y/maxresdefault.jpg",
             "published_at": "2025-03-06T11:39:08Z",
-            "view_count": 1770935,
+            "view_count": 1771994,
             "duration_sec": 39
           },
           {
@@ -2733,7 +2733,7 @@
             "channel_id": "UC4yRTQLUM1TRvNa5BLp5oWA",
             "thumbnail": "https://i.ytimg.com/vi/IvLpFVMVq0Y/maxresdefault.jpg",
             "published_at": "2025-04-03T08:33:03Z",
-            "view_count": 2402741,
+            "view_count": 2402806,
             "duration_sec": 17
           },
           {
@@ -2744,7 +2744,7 @@
             "channel_id": "UCIm68umKEkiDhmRNF0CryOQ",
             "thumbnail": "https://i.ytimg.com/vi/rWFpojan6GM/maxresdefault.jpg",
             "published_at": "2025-06-01T14:45:27Z",
-            "view_count": 2638958,
+            "view_count": 2639827,
             "duration_sec": 21
           }
         ],
@@ -2757,7 +2757,7 @@
             "channel_id": "UCDVQ0yDp7Bu-BxEfelTHL8g",
             "thumbnail": "https://i.ytimg.com/vi/C8d5xk_xCes/maxresdefault.jpg",
             "published_at": "2023-06-20T09:07:13Z",
-            "view_count": 5550723,
+            "view_count": 5551168,
             "duration_sec": 50
           },
           {
@@ -2768,7 +2768,7 @@
             "channel_id": "UCNzcxCN_Hh_lu5RCSFXKgGQ",
             "thumbnail": "https://i.ytimg.com/vi/H2vli_PAsPA/maxresdefault.jpg",
             "published_at": "2024-10-05T22:00:17Z",
-            "view_count": 4693370,
+            "view_count": 4693402,
             "duration_sec": 33
           },
           {
@@ -2779,7 +2779,7 @@
             "channel_id": "UCR89iZaBrjes0tINwzWhH4w",
             "thumbnail": "https://i.ytimg.com/vi/1SRHUO-2_wI/maxresdefault.jpg",
             "published_at": "2025-06-06T09:15:00Z",
-            "view_count": 5213385,
+            "view_count": 5214285,
             "duration_sec": 60
           },
           {
@@ -2790,7 +2790,7 @@
             "channel_id": "UCk-Y9lv2UGfTfkfNw0j3WPQ",
             "thumbnail": "https://i.ytimg.com/vi/QbwYpFJpUCc/maxresdefault.jpg",
             "published_at": "2024-09-25T09:30:12Z",
-            "view_count": 3084584,
+            "view_count": 3084663,
             "duration_sec": 55
           },
           {
@@ -2801,7 +2801,7 @@
             "channel_id": "UCR89iZaBrjes0tINwzWhH4w",
             "thumbnail": "https://i.ytimg.com/vi/7-jZRB-fi94/maxresdefault.jpg",
             "published_at": "2025-03-22T04:00:08Z",
-            "view_count": 3334994,
+            "view_count": 3336184,
             "duration_sec": 60
           },
           {
@@ -2812,7 +2812,7 @@
             "channel_id": "UCR89iZaBrjes0tINwzWhH4w",
             "thumbnail": "https://i.ytimg.com/vi/RJImrSB8MRQ/maxresdefault.jpg",
             "published_at": "2025-05-08T09:15:02Z",
-            "view_count": 3516114,
+            "view_count": 3516688,
             "duration_sec": 60
           },
           {
@@ -2823,7 +2823,7 @@
             "channel_id": "UCNVdn_5rMMXd8KklIIPRAnA",
             "thumbnail": "https://i.ytimg.com/vi/yaVl9u-JXHI/maxresdefault.jpg",
             "published_at": "2025-04-14T10:50:00Z",
-            "view_count": 3151583,
+            "view_count": 3152457,
             "duration_sec": 17
           },
           {
@@ -2834,7 +2834,7 @@
             "channel_id": "UCHjEdCXNYyvgWWcCZVTxWHA",
             "thumbnail": "https://i.ytimg.com/vi/OpaygjCb-r4/maxresdefault.jpg",
             "published_at": "2024-09-11T10:36:32Z",
-            "view_count": 1325201,
+            "view_count": 1325380,
             "duration_sec": 60
           }
         ],
@@ -2847,7 +2847,7 @@
             "channel_id": "UCQYxGmA2PAzV6Qr7s1OxfAA",
             "thumbnail": "https://i.ytimg.com/vi/D67C0fyOQo0/maxresdefault.jpg",
             "published_at": "2026-07-15T08:00:25Z",
-            "view_count": 21536260,
+            "view_count": 21741083,
             "duration_sec": 15
           },
           {
@@ -2858,7 +2858,7 @@
             "channel_id": "UCe1js1s3oYebD-6VBiEMWGQ",
             "thumbnail": "https://i.ytimg.com/vi/QDq9dH-dab8/maxresdefault.jpg",
             "published_at": "2026-09-11T09:30:07Z",
-            "view_count": 3035982,
+            "view_count": 3037015,
             "duration_sec": 38
           },
           {
@@ -2869,7 +2869,7 @@
             "channel_id": "UCNVdn_5rMMXd8KklIIPRAnA",
             "thumbnail": "https://i.ytimg.com/vi/yaVl9u-JXHI/maxresdefault.jpg",
             "published_at": "2025-04-14T10:50:00Z",
-            "view_count": 3151583,
+            "view_count": 3152515,
             "duration_sec": 17
           },
           {
@@ -2880,7 +2880,7 @@
             "channel_id": "UCvWjzRWqvzj77B3SYx8bs8w",
             "thumbnail": "https://i.ytimg.com/vi/qcCE9Dl2OQU/maxresdefault.jpg",
             "published_at": "2025-04-01T11:08:27Z",
-            "view_count": 1794158,
+            "view_count": 1795001,
             "duration_sec": 26
           },
           {
@@ -2891,7 +2891,7 @@
             "channel_id": "UCk-Y9lv2UGfTfkfNw0j3WPQ",
             "thumbnail": "https://i.ytimg.com/vi/lwNfuviDMug/maxresdefault.jpg",
             "published_at": "2025-06-14T06:30:19Z",
-            "view_count": 1393446,
+            "view_count": 1393655,
             "duration_sec": 51
           },
           {
@@ -2902,7 +2902,7 @@
             "channel_id": "UCmqxSwhkNRiFGqdjDlk9h9Q",
             "thumbnail": "https://i.ytimg.com/vi/gto26UozUFY/maxresdefault.jpg",
             "published_at": "2026-11-16T09:00:16Z",
-            "view_count": 1588845,
+            "view_count": 1743934,
             "duration_sec": 23
           },
           {
@@ -2913,7 +2913,7 @@
             "channel_id": "UCK2YrOMgAbsAraGrWyyAvdw",
             "thumbnail": "https://i.ytimg.com/vi/4jWPcb2nIuE/maxresdefault.jpg",
             "published_at": "2025-04-06T09:45:00Z",
-            "view_count": 1021674,
+            "view_count": 1023242,
             "duration_sec": 39
           },
           {
@@ -2924,7 +2924,7 @@
             "channel_id": "UCk-Y9lv2UGfTfkfNw0j3WPQ",
             "thumbnail": "https://i.ytimg.com/vi/JoXeMEkioaQ/maxresdefault.jpg",
             "published_at": "2025-07-23T09:30:16Z",
-            "view_count": 803084,
+            "view_count": 803695,
             "duration_sec": 53
           }
         ],
@@ -2937,7 +2937,7 @@
             "channel_id": "UCZdZD_q4xh-8gKgWX949Yvg",
             "thumbnail": "https://i.ytimg.com/vi/5UPVj0SjRE0/maxresdefault.jpg",
             "published_at": "2024-09-29T07:14:13Z",
-            "view_count": 3824560,
+            "view_count": 3826851,
             "duration_sec": 56
           },
           {
@@ -2948,7 +2948,7 @@
             "channel_id": "UC3vVTZ9yoBhfBhnCfW5TbxA",
             "thumbnail": "https://i.ytimg.com/vi/A-NnbQAHeJM/maxresdefault.jpg",
             "published_at": "2024-02-15T10:51:22Z",
-            "view_count": 3371076,
+            "view_count": 3371540,
             "duration_sec": 59
           },
           {
@@ -2959,7 +2959,7 @@
             "channel_id": "UCEwu364DqDNfw1F04CduCsA",
             "thumbnail": "https://i.ytimg.com/vi/h2tiPUKz2f0/maxresdefault.jpg",
             "published_at": "2023-09-08T13:08:03Z",
-            "view_count": 3136459,
+            "view_count": 3136466,
             "duration_sec": 58
           },
           {
@@ -2970,7 +2970,7 @@
             "channel_id": "UCZlTEEKh3ounqVfpf21WMeQ",
             "thumbnail": "https://i.ytimg.com/vi/d7kGLYRYbNE/maxresdefault.jpg",
             "published_at": "2023-11-15T12:12:16Z",
-            "view_count": 2913143,
+            "view_count": 2913199,
             "duration_sec": 60
           },
           {
@@ -2981,7 +2981,7 @@
             "channel_id": "UCJkLyO2HB3zfDUd_W2UOCZg",
             "thumbnail": "https://i.ytimg.com/vi/2Qu6nPFINfo/maxresdefault.jpg",
             "published_at": "2025-04-08T07:00:04Z",
-            "view_count": 5650161,
+            "view_count": 5650630,
             "duration_sec": 42
           },
           {
@@ -2992,8 +2992,19 @@
             "channel_id": "UCqcB67yy-PO8FzJcU_Ey2HQ",
             "thumbnail": "https://i.ytimg.com/vi/jYZGBTF_rPY/maxresdefault.jpg",
             "published_at": "2025-07-29T13:01:32Z",
-            "view_count": 5040271,
+            "view_count": 5043181,
             "duration_sec": 46
+          },
+          {
+            "id": "wZ3eMQID3a4",
+            "url": "https://www.youtube.com/shorts/wZ3eMQID3a4",
+            "title": "27. 다이어트 치트키",
+            "channel": "\b고기남자",
+            "channel_id": "UCT3CumbFIJiW33uq0UI3zlg",
+            "thumbnail": "https://i.ytimg.com/vi/wZ3eMQID3a4/maxresdefault.jpg",
+            "published_at": "2024-08-06T09:15:02Z",
+            "view_count": 2822460,
+            "duration_sec": 60
           },
           {
             "id": "T3GefQCg-JU",
@@ -3003,33 +3014,11 @@
             "channel_id": "UCX3jtM9TQahir7OG1aakL5Q",
             "thumbnail": "https://i.ytimg.com/vi/T3GefQCg-JU/maxresdefault.jpg",
             "published_at": "2022-12-19T01:00:11Z",
-            "view_count": 2069085,
+            "view_count": 2069170,
             "duration_sec": 60
-          },
-          {
-            "id": "4qq92IDY90Y",
-            "url": "https://www.youtube.com/shorts/4qq92IDY90Y",
-            "title": "찐으로 애정하는 다이어트 쿠팡 추천템 #shorts",
-            "channel": "Kook연주",
-            "channel_id": "UCSaEL-LEI41oepK5V5EXb2Q",
-            "thumbnail": "https://i.ytimg.com/vi/4qq92IDY90Y/maxresdefault.jpg",
-            "published_at": "2024-07-17T12:34:30Z",
-            "view_count": 2171474,
-            "duration_sec": 55
           }
         ],
         "삶의 질 상승 운동용품": [
-          {
-            "id": "PhcTmZ5tMgM",
-            "url": "https://www.youtube.com/shorts/PhcTmZ5tMgM",
-            "title": "삶의질 500% 업그레이드 시켜주는 인생꿀템 4가지 !",
-            "channel": "코스모쓰 패션한짠",
-            "channel_id": "UC-J1TDoV4mQTQkCZRKmV3Xg",
-            "thumbnail": "https://i.ytimg.com/vi/PhcTmZ5tMgM/maxresdefault.jpg",
-            "published_at": "2023-07-29T10:00:25Z",
-            "view_count": 259429,
-            "duration_sec": 55
-          },
           {
             "id": "VY1lJ0WW3xU",
             "url": "https://www.youtube.com/shorts/VY1lJ0WW3xU",
@@ -3038,7 +3027,7 @@
             "channel_id": "UCHjEdCXNYyvgWWcCZVTxWHA",
             "thumbnail": "https://i.ytimg.com/vi/VY1lJ0WW3xU/maxresdefault.jpg",
             "published_at": "2026-10-04T10:41:45Z",
-            "view_count": 322470,
+            "view_count": 322779,
             "duration_sec": 53
           },
           {
@@ -3049,7 +3038,7 @@
             "channel_id": "UCVLnh_ablnFKTcz0U9RhA-A",
             "thumbnail": "https://i.ytimg.com/vi/kH9iTgve2HA/maxresdefault.jpg",
             "published_at": "2024-03-31T10:00:38Z",
-            "view_count": 53083,
+            "view_count": 53157,
             "duration_sec": 57
           },
           {
@@ -3060,7 +3049,7 @@
             "channel_id": "UCxVrlgrrirBDZuLfGM8WTlw",
             "thumbnail": "https://i.ytimg.com/vi/KdNxbSUJoMY/maxresdefault.jpg",
             "published_at": "2026-09-18T11:36:37Z",
-            "view_count": 372358,
+            "view_count": 372361,
             "duration_sec": 41
           },
           {
@@ -3082,7 +3071,7 @@
             "channel_id": "UCM_LjLAbYOV6I1JgbGcDcIw",
             "thumbnail": "https://i.ytimg.com/vi/abXtHdcmFb0/maxresdefault.jpg",
             "published_at": "2025-04-07T09:15:00Z",
-            "view_count": 20162,
+            "view_count": 20253,
             "duration_sec": 50
           },
           {
@@ -3093,7 +3082,7 @@
             "channel_id": "UCbhvpiqYnqw63b_sECJ3WCA",
             "thumbnail": "https://i.ytimg.com/vi/TnuFVpznDwA/maxresdefault.jpg",
             "published_at": "2024-09-09T01:13:44Z",
-            "view_count": 21108,
+            "view_count": 21134,
             "duration_sec": 16
           },
           {
@@ -3104,8 +3093,19 @@
             "channel_id": "UCzSkuJfUqZizbFWR4SGQrFA",
             "thumbnail": "https://i.ytimg.com/vi/2Xn6PE7nzJY/maxresdefault.jpg",
             "published_at": "2026-10-22T05:17:09Z",
-            "view_count": 52698,
+            "view_count": 52699,
             "duration_sec": 60
+          },
+          {
+            "id": "iKz6sNZ67Yc",
+            "url": "https://www.youtube.com/shorts/iKz6sNZ67Yc",
+            "title": "달리기 엄청난 효과 | 삶의 질 상승 | 복근도 매일 유지 #다이어트브이로그 #달리기",
+            "channel": "지니핏",
+            "channel_id": "UCuo3uD6k-M2yPcCa6BnwDhA",
+            "thumbnail": "https://i.ytimg.com/vi/iKz6sNZ67Yc/maxresdefault.jpg",
+            "published_at": "2024-04-12T09:00:38Z",
+            "view_count": 6214,
+            "duration_sec": 42
           }
         ]
       }
@@ -3122,7 +3122,7 @@
             "channel_id": "UCao4qHQPcLZSRbRdsrrFRYw",
             "thumbnail": "https://i.ytimg.com/vi/wATg7uV0Et8/maxresdefault.jpg",
             "published_at": "2024-10-10T09:01:00Z",
-            "view_count": 6638493,
+            "view_count": 6638777,
             "duration_sec": 30
           },
           {
@@ -3133,7 +3133,7 @@
             "channel_id": "UCj3gwvuY8VSRrIpydbgbNnw",
             "thumbnail": "https://i.ytimg.com/vi/fa5rduBgz34/maxresdefault.jpg",
             "published_at": "2024-07-03T00:20:50Z",
-            "view_count": 4956748,
+            "view_count": 4957087,
             "duration_sec": 59
           },
           {
@@ -3144,7 +3144,7 @@
             "channel_id": "UCTnnC2lKarlRcVbJxTxShyg",
             "thumbnail": "https://i.ytimg.com/vi/pk_zGOHBQdo/maxresdefault.jpg",
             "published_at": "2025-09-12T08:57:19Z",
-            "view_count": 9367365,
+            "view_count": 9368384,
             "duration_sec": 40
           },
           {
@@ -3155,7 +3155,7 @@
             "channel_id": "UCbd6uVbM2tDvPy2EFm-NuPA",
             "thumbnail": "https://i.ytimg.com/vi/kakXplD7vO8/maxresdefault.jpg",
             "published_at": "2024-10-19T13:00:58Z",
-            "view_count": 12000953,
+            "view_count": 12002044,
             "duration_sec": 60
           },
           {
@@ -3166,7 +3166,7 @@
             "channel_id": "UCZdZD_q4xh-8gKgWX949Yvg",
             "thumbnail": "https://i.ytimg.com/vi/ZDJU7Nh7Qeo/maxresdefault.jpg",
             "published_at": "2024-09-22T07:41:52Z",
-            "view_count": 3866371,
+            "view_count": 3866604,
             "duration_sec": 60
           },
           {
@@ -3177,7 +3177,7 @@
             "channel_id": "UCZdZD_q4xh-8gKgWX949Yvg",
             "thumbnail": "https://i.ytimg.com/vi/5UPVj0SjRE0/maxresdefault.jpg",
             "published_at": "2024-09-29T07:14:13Z",
-            "view_count": 3824560,
+            "view_count": 3826851,
             "duration_sec": 56
           },
           {
@@ -3188,7 +3188,7 @@
             "channel_id": "UC3vVTZ9yoBhfBhnCfW5TbxA",
             "thumbnail": "https://i.ytimg.com/vi/A-NnbQAHeJM/maxresdefault.jpg",
             "published_at": "2024-02-15T10:51:22Z",
-            "view_count": 3371076,
+            "view_count": 3371540,
             "duration_sec": 59
           },
           {
@@ -3199,7 +3199,7 @@
             "channel_id": "UCt7WwR9eZKvp12PQk4O5jNw",
             "thumbnail": "https://i.ytimg.com/vi/SogKiw50aEA/maxresdefault.jpg",
             "published_at": "2023-08-05T07:47:06Z",
-            "view_count": 3149294,
+            "view_count": 3149681,
             "duration_sec": 34
           }
         ],
@@ -3212,7 +3212,7 @@
             "channel_id": "UCbd6uVbM2tDvPy2EFm-NuPA",
             "thumbnail": "https://i.ytimg.com/vi/kakXplD7vO8/maxresdefault.jpg",
             "published_at": "2024-10-19T13:00:58Z",
-            "view_count": 12000953,
+            "view_count": 12002084,
             "duration_sec": 60
           },
           {
@@ -3223,7 +3223,7 @@
             "channel_id": "UCt7WwR9eZKvp12PQk4O5jNw",
             "thumbnail": "https://i.ytimg.com/vi/SogKiw50aEA/maxresdefault.jpg",
             "published_at": "2023-08-05T07:47:06Z",
-            "view_count": 3149294,
+            "view_count": 3149686,
             "duration_sec": 34
           },
           {
@@ -3234,7 +3234,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/AYlWCQ4ROI8/maxresdefault.jpg",
             "published_at": "2026-07-30T10:36:35Z",
-            "view_count": 3861465,
+            "view_count": 3864924,
             "duration_sec": 31
           },
           {
@@ -3245,7 +3245,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/hP0MxFm9d6g/maxresdefault.jpg",
             "published_at": "2026-07-23T09:48:22Z",
-            "view_count": 3473052,
+            "view_count": 3500177,
             "duration_sec": 38
           },
           {
@@ -3256,7 +3256,7 @@
             "channel_id": "UCXP9gf8tDnLG5r-d0Licl-g",
             "thumbnail": "https://i.ytimg.com/vi/e5jj_xjxxpE/maxresdefault.jpg",
             "published_at": "2025-08-12T12:27:35Z",
-            "view_count": 2758404,
+            "view_count": 2759051,
             "duration_sec": 58
           },
           {
@@ -3267,7 +3267,7 @@
             "channel_id": "UCE__9-aFDtAsR9Vn8XA4DFA",
             "thumbnail": "https://i.ytimg.com/vi/yDs6Cgt5gMw/maxresdefault.jpg",
             "published_at": "2025-02-05T08:34:56Z",
-            "view_count": 1956354,
+            "view_count": 1961268,
             "duration_sec": 56
           },
           {
@@ -3278,7 +3278,7 @@
             "channel_id": "UCOU8XYXbXE6oyboOZLV_w5g",
             "thumbnail": "https://i.ytimg.com/vi/P8iPBkoLd3I/maxresdefault.jpg",
             "published_at": "2024-03-02T10:00:25Z",
-            "view_count": 1572327,
+            "view_count": 1573966,
             "duration_sec": 44
           },
           {
@@ -3289,7 +3289,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/9--W3WEq2sc/maxresdefault.jpg",
             "published_at": "2026-01-25T09:42:11Z",
-            "view_count": 2323419,
+            "view_count": 2324833,
             "duration_sec": 31
           }
         ],
@@ -3302,7 +3302,7 @@
             "channel_id": "UCTnnC2lKarlRcVbJxTxShyg",
             "thumbnail": "https://i.ytimg.com/vi/pk_zGOHBQdo/maxresdefault.jpg",
             "published_at": "2025-09-12T08:57:19Z",
-            "view_count": 9367365,
+            "view_count": 9368384,
             "duration_sec": 40
           },
           {
@@ -3313,7 +3313,7 @@
             "channel_id": "UCZdZD_q4xh-8gKgWX949Yvg",
             "thumbnail": "https://i.ytimg.com/vi/ZDJU7Nh7Qeo/maxresdefault.jpg",
             "published_at": "2024-09-22T07:41:52Z",
-            "view_count": 3866371,
+            "view_count": 3866604,
             "duration_sec": 60
           },
           {
@@ -3324,7 +3324,7 @@
             "channel_id": "UCXP9gf8tDnLG5r-d0Licl-g",
             "thumbnail": "https://i.ytimg.com/vi/eDhCQt5kgfA/maxresdefault.jpg",
             "published_at": "2025-07-14T09:52:21Z",
-            "view_count": 5842973,
+            "view_count": 5843078,
             "duration_sec": 53
           },
           {
@@ -3335,7 +3335,7 @@
             "channel_id": "UC3CELODQnl5pGSWyS3OmMOA",
             "thumbnail": "https://i.ytimg.com/vi/Oz3d-wT2DVs/maxresdefault.jpg",
             "published_at": "2025-07-02T10:01:21Z",
-            "view_count": 5593620,
+            "view_count": 5597170,
             "duration_sec": 31
           },
           {
@@ -3346,7 +3346,7 @@
             "channel_id": "UCXP9gf8tDnLG5r-d0Licl-g",
             "thumbnail": "https://i.ytimg.com/vi/5zfvV1yk_P0/maxresdefault.jpg",
             "published_at": "2026-10-14T10:02:15Z",
-            "view_count": 5002672,
+            "view_count": 5041396,
             "duration_sec": 54
           },
           {
@@ -3357,7 +3357,7 @@
             "channel_id": "UCjJF4FoKw2o5b03UIS2OaJA",
             "thumbnail": "https://i.ytimg.com/vi/GtRUeFsKXdQ/maxresdefault.jpg",
             "published_at": "2025-07-22T08:29:15Z",
-            "view_count": 3685918,
+            "view_count": 3687669,
             "duration_sec": 46
           },
           {
@@ -3368,7 +3368,7 @@
             "channel_id": "UCZdZD_q4xh-8gKgWX949Yvg",
             "thumbnail": "https://i.ytimg.com/vi/_MCWkPKMOwc/maxresdefault.jpg",
             "published_at": "2024-10-13T10:15:35Z",
-            "view_count": 2045579,
+            "view_count": 2046181,
             "duration_sec": 55
           },
           {
@@ -3379,7 +3379,7 @@
             "channel_id": "UCXP9gf8tDnLG5r-d0Licl-g",
             "thumbnail": "https://i.ytimg.com/vi/5HFER1FrNMQ/maxresdefault.jpg",
             "published_at": "2026-06-17T12:54:55Z",
-            "view_count": 3248346,
+            "view_count": 3248573,
             "duration_sec": 41
           }
         ],
@@ -3392,7 +3392,7 @@
             "channel_id": "UCnCjgMLXPwpxzP2TaNuKgQQ",
             "thumbnail": "https://i.ytimg.com/vi/iPp-Ili_uO8/maxresdefault.jpg",
             "published_at": "2026-08-17T02:29:30Z",
-            "view_count": 2103799,
+            "view_count": 2106683,
             "duration_sec": 34
           },
           {
@@ -3403,7 +3403,7 @@
             "channel_id": "UCqq2OhSVODboKDLBZZsd_-w",
             "thumbnail": "https://i.ytimg.com/vi/hh8xSHE4jPQ/maxresdefault.jpg",
             "published_at": "2025-10-28T08:00:52Z",
-            "view_count": 86536,
+            "view_count": 86833,
             "duration_sec": 33
           },
           {
@@ -3447,7 +3447,7 @@
             "channel_id": "UCCaZuLeppE98wkx5CJHvYCQ",
             "thumbnail": "https://i.ytimg.com/vi/qo36eaTqQtU/maxresdefault.jpg",
             "published_at": "2026-11-26T09:00:38Z",
-            "view_count": 1089,
+            "view_count": 1096,
             "duration_sec": 13
           },
           {
@@ -3458,7 +3458,7 @@
             "channel_id": "UCUuzfmulFfR4iD3fHoe2XNQ",
             "thumbnail": "https://i.ytimg.com/vi/GvmlPM2Wyg8/maxresdefault.jpg",
             "published_at": "2026-11-22T08:33:03Z",
-            "view_count": 336,
+            "view_count": 338,
             "duration_sec": 41
           },
           {
@@ -3482,8 +3482,19 @@
             "channel_id": "UCXP9gf8tDnLG5r-d0Licl-g",
             "thumbnail": "https://i.ytimg.com/vi/e5jj_xjxxpE/maxresdefault.jpg",
             "published_at": "2025-08-12T12:27:35Z",
-            "view_count": 2758404,
+            "view_count": 2759106,
             "duration_sec": 58
+          },
+          {
+            "id": "IAW-ieeR-nE",
+            "url": "https://www.youtube.com/shorts/IAW-ieeR-nE",
+            "title": "몇백만원 쓰고 정착한 쿠팡 무첨가물 건강 먹거리 10가지",
+            "channel": "날씬쿡",
+            "channel_id": "UCFqKzIsaRD6dKzfFSG1-CVQ",
+            "thumbnail": "https://i.ytimg.com/vi/IAW-ieeR-nE/maxresdefault.jpg",
+            "published_at": "2025-09-17T13:41:39Z",
+            "view_count": 1155139,
+            "duration_sec": 33
           },
           {
             "id": "YnAj3ydmBDs",
@@ -3493,7 +3504,7 @@
             "channel_id": "UCaWno-dFpDYeQ4rSAvyh5JA",
             "thumbnail": "https://i.ytimg.com/vi/YnAj3ydmBDs/maxresdefault.jpg",
             "published_at": "2025-10-16T17:43:31Z",
-            "view_count": 647372,
+            "view_count": 650084,
             "duration_sec": 57
           }
         ]
